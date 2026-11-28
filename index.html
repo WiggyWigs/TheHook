@@ -146,6 +146,9 @@
   .season-note { color: var(--muted); font-size: 0.82rem; margin: 0 0 0.75rem; }
   #season-table td, #season-table th, #season-games td, #season-games th { text-align: center; }
   #season-table td:first-child { font-weight: 700; }
+  #trap-splits-table td, #trap-splits-table th { text-align: center; }
+  #trap-splits-table td.split-name { text-align: left; font-weight: 600; }
+  .splits-controls { margin: 0 0 0.75rem; font-size: 0.85rem; color: var(--muted); }
   .season-games { margin-top: 0.75rem; font-size: 0.85rem; }
   .season-games summary { cursor: pointer; color: var(--muted); margin-bottom: 0.5rem; }
   #season-games .filter-row th { padding-top: 0; }
@@ -297,6 +300,25 @@
       </table>
     </div>
   </details>
+</div>
+
+<div class="season" id="trap-splits" style="display:none;">
+  <h2 class="section-title">Trap Splits (10+ games)</h2>
+  <p class="season-note" id="trap-splits-note"></p>
+  <div class="splits-controls">
+    <label>League <select id="trap-splits-league" aria-label="League for trap splits">
+      <option value="NCAAF">College</option>
+      <option value="NFL">NFL</option>
+      <option value="ALL">Both</option>
+    </select></label>
+  </div>
+  <div class="table-wrap">
+    <table id="trap-splits-table">
+      <thead><tr><th>Side</th><th>Split</th><th>Games</th><th>Straight</th><th>Tease +4</th><th>Tease +5</th><th>Tease +6</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p class="none" id="trap-splits-none" style="display:none;"></p>
 </div>
 
 <div class="empty-state" id="empty-state" style="display:none;">
@@ -674,7 +696,77 @@
         <td><span class="dots"><span class="dot ${angle.key} on" tabindex="0" data-tip="${esc(angle.title)}">${angle.letter}</span></span></td></tr>`).join("");
     filterPlays();
     document.getElementById("season").style.display = "block";
+    renderSplits(games, threshold, ticketCut, edgeData);
   }
+
+  // Trap splits: every graded trap play (same trap rule as the Season Record), cut by
+  // home/away, favorite/underdog and size of the kickoff line. A cut only appears once it
+  // has MIN_SPLIT_GAMES graded games. Each game is graded on both the line side and the
+  // money side, at the line at kickoff, straight up and teased 4/5/6 points toward the team.
+  const MIN_SPLIT_GAMES = 10;
+  const SPLIT_TEASES = [4, 5, 6];
+  const SIZE_BANDS = [["Line under 7", (a) => a < 7], ["Line 7 - 13.5", (a) => a >= 7 && a < 14], ["Line 14+", (a) => a >= 14]];
+  let splitsArgs = null;
+  let splitsLeague = "NCAAF";
+  try {
+    const saved = localStorage.getItem("hookSplitsLeague");
+    if (saved === "NFL" || saved === "ALL" || saved === "NCAAF") splitsLeague = saved;
+  } catch (e) { /* default - fine */ }
+
+  function renderSplits(games, threshold, ticketCut, edgeData) {
+    splitsArgs = [games, threshold, ticketCut, edgeData];
+    const cells = new Map();
+    let trapGraded = 0, trapPending = 0;
+    for (const r of games) {
+      if (splitsLeague !== "ALL" && r.league !== splitsLeague) continue;
+      const row = toRow({ ...r, status: r.final ? "complete" : "scheduled" }, threshold, edgeData, ticketCut);
+      const trap = row.angles.find((a) => a.key === "trap");
+      if (!trap || !trap.met) continue;
+      if (!r.final || r.line === null || r.line === undefined) { trapPending++; continue; }
+      trapGraded++;
+      const majSide = r.home_money > 60 ? "home" : "away";
+      const band = SIZE_BANDS.find(([, test]) => test(Math.abs(r.line)))[0];
+      for (const [sideKind, side] of [["Line side", majSide === "home" ? "away" : "home"], ["Money side", majSide]]) {
+        const sideLine = side === "home" ? r.line : -r.line;
+        const margin = side === "home" ? r.home_score - r.away_score : r.away_score - r.home_score;
+        const ha = side === "home" ? "Home" : "Away";
+        const fd = sideLine < 0 ? "Favorite" : sideLine > 0 ? "Underdog" : null;
+        for (const h of [null, ha]) for (const f of (fd ? [null, fd] : [null])) for (const b of [null, band]) {
+          const key = [sideKind, h, f, b].join("|");
+          const c = cells.get(key) || { sideKind, parts: [h, f, b].filter(Boolean), n: 0, straight: [0, 0, 0], tease: SPLIT_TEASES.map(() => [0, 0, 0]) };
+          cells.set(key, c);
+          c.n++;
+          const grade = (arr, v) => { arr[v > 0 ? 0 : v < 0 ? 1 : 2]++; };
+          grade(c.straight, margin + sideLine);
+          SPLIT_TEASES.forEach((t, i) => grade(c.tease[i], margin + sideLine + t));
+        }
+      }
+    }
+    const fmtRec = ([w, l, p]) => `${w}-${l}${p ? `-${p}` : ""} (${w + l ? ((100 * w) / (w + l)).toFixed(0) : "-"}%)`;
+    const shown = [...cells.values()]
+      .filter((c) => c.n >= MIN_SPLIT_GAMES)
+      .sort((a, b) => (a.sideKind === b.sideKind ? 0 : a.sideKind === "Line side" ? -1 : 1)
+        || a.parts.length - b.parts.length || b.n - a.n || a.parts.join().localeCompare(b.parts.join()));
+    document.querySelector("#trap-splits-table tbody").innerHTML = shown.map((c) => `
+      <tr><td>${c.sideKind}</td><td class="split-name">${esc(c.parts.join(" · ") || "All trap games")}</td><td>${c.n}</td>
+        <td>${fmtRec(c.straight)}</td>${c.tease.map((t) => `<td>${fmtRec(t)}</td>`).join("")}</tr>`).join("");
+    const leagueName = { NCAAF: "College", NFL: "NFL", ALL: "College and NFL" }[splitsLeague];
+    document.getElementById("trap-splits-note").textContent =
+      `${leagueName}: ${trapGraded} graded trap games${trapPending ? ` (${trapPending} not final yet)` : ""}. Each game is graded on both the line side ` +
+      `(the team the line moved toward) and the money side, at DraftKings' line at kickoff. Tease columns move the line 4, 5 or 6 points toward that team. ` +
+      `A split only shows once it has ${MIN_SPLIT_GAMES}+ graded games. Splits overlap (a game sits in several rows) and the money side mirrors the line side. ` +
+      `A 2-team teaser needs roughly 72-74% a leg to break even, and records under ~100 games are noise.`;
+    const noneEl = document.getElementById("trap-splits-none");
+    noneEl.textContent = `No split has ${MIN_SPLIT_GAMES} graded trap games yet.`;
+    noneEl.style.display = shown.length ? "none" : "block";
+    document.getElementById("trap-splits").style.display = "block";
+  }
+  document.getElementById("trap-splits-league").value = splitsLeague;
+  document.getElementById("trap-splits-league").addEventListener("change", (e) => {
+    splitsLeague = e.target.value;
+    try { localStorage.setItem("hookSplitsLeague", splitsLeague); } catch (err) { /* not remembered - fine */ }
+    if (splitsArgs) renderSplits(...splitsArgs);
+  });
 
   // Graded plays: show only the angle picked in the box under the Angle header
   function filterPlays() {

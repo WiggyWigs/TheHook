@@ -5951,6 +5951,18 @@
     "home": "Sam Houston State Bearkats",
     "start_time": "2026-11-21T19:00:00.000Z"
   },
+  "NCAAF:290218": {
+    "line": 3.5,
+    "home_bets": 38,
+    "home_money": 50,
+    "away_bets": 62,
+    "away_money": 50,
+    "frozen_at": "2026-11-28T16:36:47+00:00",
+    "frozen_for": "kickoff",
+    "away": "Central Michigan Chippewas",
+    "home": "Ball State Cardinals",
+    "start_time": "2026-11-28T17:00:00.000Z"
+  },
   "NCAAF:290222": {
     "line": 8.5,
     "home_bets": 42,
@@ -5962,6 +5974,42 @@
     "away": "North Dakota State Bison",
     "home": "San Jose State Spartans",
     "start_time": "2026-11-27T20:30:00.000Z"
+  },
+  "NCAAF:290223": {
+    "line": -5.5,
+    "home_bets": 52,
+    "home_money": 34,
+    "away_bets": 48,
+    "away_money": 66,
+    "frozen_at": "2026-11-28T16:36:47+00:00",
+    "frozen_for": "kickoff",
+    "away": "North Carolina State Wolfpack",
+    "home": "North Carolina Tar Heels",
+    "start_time": "2026-11-28T17:00:00.000Z"
+  },
+  "NCAAF:290228": {
+    "line": 3.5,
+    "home_bets": 47,
+    "home_money": 60,
+    "away_bets": 53,
+    "away_money": 40,
+    "frozen_at": "2026-11-28T16:36:47+00:00",
+    "frozen_for": "kickoff",
+    "away": "UConn Huskies",
+    "home": "Wyoming Cowboys",
+    "start_time": "2026-11-28T17:00:00.000Z"
+  },
+  "NCAAF:290231": {
+    "line": -24.5,
+    "home_bets": 69,
+    "home_money": 79,
+    "away_bets": 31,
+    "away_money": 21,
+    "frozen_at": "2026-11-28T16:36:47+00:00",
+    "frozen_for": "kickoff",
+    "away": "Boston College Eagles",
+    "home": "Miami (FL) Hurricanes",
+    "start_time": "2026-11-28T17:00:00.000Z"
   },
   "NCAAF:290233": {
     "line": -7.5,
@@ -5975,6 +6023,30 @@
     "home": "New Mexico Lobos",
     "start_time": "2026-11-27T21:30:00.000Z"
   },
+  "NCAAF:290235": {
+    "line": 16.5,
+    "home_bets": 38,
+    "home_money": 45,
+    "away_bets": 62,
+    "away_money": 55,
+    "frozen_at": "2026-11-28T16:36:47+00:00",
+    "frozen_for": "kickoff",
+    "away": "Navy Midshipmen",
+    "home": "Charlotte 49ers",
+    "start_time": "2026-11-28T17:00:00.000Z"
+  },
+  "NCAAF:290247": {
+    "line": 24.5,
+    "home_bets": 49,
+    "home_money": 27,
+    "away_bets": 51,
+    "away_money": 73,
+    "frozen_at": "2026-11-28T16:36:47+00:00",
+    "frozen_for": "kickoff",
+    "away": "Notre Dame Fighting Irish",
+    "home": "Syracuse Orange",
+    "start_time": "2026-11-28T17:00:00.000Z"
+  },
   "NCAAF:290252": {
     "line": -9.5,
     "home_bets": 39,
@@ -5986,6 +6058,18 @@
     "away": "Minnesota Golden Gophers",
     "home": "Wisconsin Badgers",
     "start_time": "2026-11-28T00:30:00.000Z"
+  },
+  "NCAAF:290254": {
+    "line": -1.5,
+    "home_bets": 34,
+    "home_money": 11,
+    "away_bets": 66,
+    "away_money": 89,
+    "frozen_at": "2026-11-28T16:36:47+00:00",
+    "frozen_for": "kickoff",
+    "away": "Louisiana Tech Bulldogs",
+    "home": "Georgia Southern Eagles",
+    "start_time": "2026-11-28T17:00:00.000Z"
   },
   "NCAAF:290255": {
     "line": 9.5,
@@ -5999,6 +6083,18 @@
     "home": "Kennesaw State Owls",
     "start_time": "2026-10-22T23:00:00.000Z"
   },
+  "NCAAF:290257": {
+    "line": -10,
+    "home_bets": 42,
+    "home_money": 54,
+    "away_bets": 58,
+    "away_money": 46,
+    "frozen_at": "2026-11-28T16:36:47+00:00",
+    "frozen_for": "kickoff",
+    "away": "Michigan Wolverines",
+    "home": "Ohio State Buckeyes",
+    "start_time": "2026-11-28T17:00:00.000Z"
+  },
   "NCAAF:290259": {
     "line": -5.5,
     "home_bets": 66,
@@ -6010,6 +6106,18 @@
     "away": "Missouri State Bears",
     "home": "Florida International Panthers",
     "start_time": "2026-11-07T21:00:00.000Z"
+  },
+  "NCAAF:290263": {
+    "line": 3,
+    "home_bets": 56,
+    "home_money": 50,
+    "away_bets": 44,
+    "away_money": 50,
+    "frozen_at": "2026-11-28T16:36:47+00:00",
+    "frozen_for": "kickoff",
+    "away": "Louisville Cardinals",
+    "home": "Kentucky Wildcats",
+    "start_time": "2026-11-28T17:00:00.000Z"
   },
   "NCAAF:290390": {
     "line": 1.5,

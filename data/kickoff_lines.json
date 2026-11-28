@@ -5867,6 +5867,18 @@
     "home": "Ole Miss Rebels",
     "start_time": "2026-11-27T17:00:00.000Z"
   },
+  "NCAAF:290206": {
+    "line": -7,
+    "home_bets": 40,
+    "home_money": 40,
+    "away_bets": 60,
+    "away_money": 60,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Tulane Green Wave",
+    "home": "South Florida Bulls",
+    "start_time": "2026-11-28T20:30:00.000Z"
+  },
   "NCAAF:290207": {
     "line": 7.5,
     "home_bets": 34,
@@ -6059,6 +6071,42 @@
     "home": "North Carolina Tar Heels",
     "start_time": "2026-11-28T17:00:00.000Z"
   },
+  "NCAAF:290224": {
+    "line": 7,
+    "home_bets": 35,
+    "home_money": 61,
+    "away_bets": 65,
+    "away_money": 39,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "SMU Mustangs",
+    "home": "Stanford Cardinal",
+    "start_time": "2026-11-28T20:30:00.000Z"
+  },
+  "NCAAF:290226": {
+    "line": -17.5,
+    "home_bets": 44,
+    "home_money": 26,
+    "away_bets": 56,
+    "away_money": 74,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Cincinnati Bearcats",
+    "home": "BYU Cougars",
+    "start_time": "2026-11-28T20:30:00.000Z"
+  },
+  "NCAAF:290227": {
+    "line": 9.5,
+    "home_bets": 35,
+    "home_money": 50,
+    "away_bets": 65,
+    "away_money": 50,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Penn State Nittany Lions",
+    "home": "Maryland Terrapins",
+    "start_time": "2026-11-28T20:30:00.000Z"
+  },
   "NCAAF:290228": {
     "line": 3.5,
     "home_bets": 47,
@@ -6071,6 +6119,18 @@
     "home": "Wyoming Cowboys",
     "start_time": "2026-11-28T17:00:00.000Z"
   },
+  "NCAAF:290229": {
+    "line": 4.5,
+    "home_bets": 64,
+    "home_money": 52,
+    "away_bets": 36,
+    "away_money": 48,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "USC Trojans",
+    "home": "UCLA Bruins",
+    "start_time": "2026-11-28T20:30:00.000Z"
+  },
   "NCAAF:290231": {
     "line": -24.5,
     "home_bets": 69,
@@ -6082,6 +6142,18 @@
     "away": "Boston College Eagles",
     "home": "Miami (FL) Hurricanes",
     "start_time": "2026-11-28T17:00:00.000Z"
+  },
+  "NCAAF:290232": {
+    "line": -3.5,
+    "home_bets": 41,
+    "home_money": 37,
+    "away_bets": 59,
+    "away_money": 63,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "UMass Minutemen",
+    "home": "Bowling Green Falcons",
+    "start_time": "2026-11-28T20:30:00.000Z"
   },
   "NCAAF:290233": {
     "line": -7.5,
@@ -6119,6 +6191,30 @@
     "home": "Charlotte 49ers",
     "start_time": "2026-11-28T17:00:00.000Z"
   },
+  "NCAAF:290238": {
+    "line": -1.5,
+    "home_bets": 66,
+    "home_money": 78,
+    "away_bets": 34,
+    "away_money": 22,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Virginia Cavaliers",
+    "home": "Virginia Tech Hokies",
+    "start_time": "2026-11-28T20:00:00.000Z"
+  },
+  "NCAAF:290239": {
+    "line": -14.5,
+    "home_bets": 70,
+    "home_money": 73,
+    "away_bets": 30,
+    "away_money": 27,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Duke Blue Devils",
+    "home": "Wake Forest Demon Deacons",
+    "start_time": "2026-11-28T20:30:00.000Z"
+  },
   "NCAAF:290240": {
     "line": 4.5,
     "home_bets": 21,
@@ -6131,6 +6227,18 @@
     "home": "Rice Owls",
     "start_time": "2026-11-28T19:00:00.000Z"
   },
+  "NCAAF:290242": {
+    "line": 2.5,
+    "home_bets": 35,
+    "home_money": 22,
+    "away_bets": 65,
+    "away_money": 78,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Michigan State Spartans",
+    "home": "Rutgers Scarlet Knights",
+    "start_time": "2026-11-28T21:15:00.000Z"
+  },
   "NCAAF:290247": {
     "line": 24.5,
     "home_bets": 49,
@@ -6142,6 +6250,18 @@
     "away": "Notre Dame Fighting Irish",
     "home": "Syracuse Orange",
     "start_time": "2026-11-28T17:00:00.000Z"
+  },
+  "NCAAF:290248": {
+    "line": -5.5,
+    "home_bets": 65,
+    "home_money": 74,
+    "away_bets": 35,
+    "away_money": 26,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "UTEP Miners",
+    "home": "Northern Illinois Huskies",
+    "start_time": "2026-11-28T20:30:00.000Z"
   },
   "NCAAF:290249": {
     "line": 14.5,
@@ -6191,6 +6311,18 @@
     "home": "Wisconsin Badgers",
     "start_time": "2026-11-28T00:30:00.000Z"
   },
+  "NCAAF:290253": {
+    "line": -2.5,
+    "home_bets": 80,
+    "home_money": 62,
+    "away_bets": 20,
+    "away_money": 38,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "UAB Blazers",
+    "home": "North Texas Mean Green",
+    "start_time": "2026-11-28T21:00:00.000Z"
+  },
   "NCAAF:290254": {
     "line": -1.5,
     "home_bets": 34,
@@ -6215,6 +6347,18 @@
     "home": "Kennesaw State Owls",
     "start_time": "2026-10-22T23:00:00.000Z"
   },
+  "NCAAF:290256": {
+    "line": 7,
+    "home_bets": 51,
+    "home_money": 42,
+    "away_bets": 49,
+    "away_money": 58,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "South Carolina Gamecocks",
+    "home": "Clemson Tigers",
+    "start_time": "2026-11-28T20:00:00.000Z"
+  },
   "NCAAF:290257": {
     "line": -10,
     "home_bets": 42,
@@ -6226,6 +6370,18 @@
     "away": "Michigan Wolverines",
     "home": "Ohio State Buckeyes",
     "start_time": "2026-11-28T17:00:00.000Z"
+  },
+  "NCAAF:290258": {
+    "line": -37.5,
+    "home_bets": 62,
+    "home_money": 68,
+    "away_bets": 38,
+    "away_money": 32,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Georgia Tech Yellow Jackets",
+    "home": "Georgia Bulldogs",
+    "start_time": "2026-11-28T20:45:00.000Z"
   },
   "NCAAF:290259": {
     "line": -5.5,
@@ -6239,6 +6395,18 @@
     "home": "Florida International Panthers",
     "start_time": "2026-11-07T21:00:00.000Z"
   },
+  "NCAAF:290260": {
+    "line": -3.5,
+    "home_bets": 61,
+    "home_money": 52,
+    "away_bets": 39,
+    "away_money": 48,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Troy Trojans",
+    "home": "Arkansas State Red Wolves",
+    "start_time": "2026-11-28T20:00:00.000Z"
+  },
   "NCAAF:290261": {
     "line": -17.5,
     "home_bets": 62,
@@ -6251,6 +6419,18 @@
     "home": "James Madison Dukes",
     "start_time": "2026-11-28T19:00:00.000Z"
   },
+  "NCAAF:290262": {
+    "line": -3,
+    "home_bets": 35,
+    "home_money": 39,
+    "away_bets": 65,
+    "away_money": 61,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Jacksonville State Gamecocks",
+    "home": "Delaware Fightin Blue Hens",
+    "start_time": "2026-11-28T20:30:00.000Z"
+  },
   "NCAAF:290263": {
     "line": 3,
     "home_bets": 56,
@@ -6262,6 +6442,18 @@
     "away": "Louisville Cardinals",
     "home": "Kentucky Wildcats",
     "start_time": "2026-11-28T17:00:00.000Z"
+  },
+  "NCAAF:290264": {
+    "line": 1.5,
+    "home_bets": 46,
+    "home_money": 59,
+    "away_bets": 54,
+    "away_money": 41,
+    "frozen_at": "2026-11-28T19:44:06+00:00",
+    "frozen_for": "kickoff",
+    "away": "Oklahoma Sooners",
+    "home": "Missouri Tigers",
+    "start_time": "2026-11-28T21:15:00.000Z"
   },
   "NCAAF:290390": {
     "line": 1.5,

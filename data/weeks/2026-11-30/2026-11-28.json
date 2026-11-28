@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-11-28T21:31:28+00:00",
+  "pulled_at": "2026-11-28T23:46:22+00:00",
   "games": [
     {
       "id": 290825,
@@ -135,9 +135,9 @@
       "away_abbr": "NYJ",
       "line": 5.5,
       "home_bets": 50,
-      "home_money": 44,
+      "home_money": 46,
       "away_bets": 50,
-      "away_money": 56,
+      "away_money": 54,
       "home_score": null,
       "away_score": null
     },
@@ -155,9 +155,9 @@
       "away_abbr": "BAL",
       "line": -6.5,
       "home_bets": 59,
-      "home_money": 61,
+      "home_money": 60,
       "away_bets": 41,
-      "away_money": 39,
+      "away_money": 40,
       "home_score": null,
       "away_score": null
     },
@@ -173,11 +173,11 @@
       "away": "Atlanta Falcons",
       "home_abbr": "MIN",
       "away_abbr": "ATL",
-      "line": -7,
+      "line": -6.5,
       "home_bets": 79,
-      "home_money": 79,
+      "home_money": 80,
       "away_bets": 21,
-      "away_money": 21,
+      "away_money": 20,
       "home_score": null,
       "away_score": null
     },
@@ -234,10 +234,10 @@
       "home_abbr": "LAC",
       "away_abbr": "NE",
       "line": 3,
-      "home_bets": 40,
-      "home_money": 43,
-      "away_bets": 60,
-      "away_money": 57,
+      "home_bets": 42,
+      "home_money": 41,
+      "away_bets": 58,
+      "away_money": 59,
       "home_score": null,
       "away_score": null
     },
@@ -254,10 +254,10 @@
       "home_abbr": "ARI",
       "away_abbr": "WAS",
       "line": 6.5,
-      "home_bets": 16,
-      "home_money": 16,
-      "away_bets": 84,
-      "away_money": 84,
+      "home_bets": 17,
+      "home_money": 17,
+      "away_bets": 83,
+      "away_money": 83,
       "home_score": null,
       "away_score": null
     },
@@ -293,7 +293,7 @@
       "away": "Las Vegas Raiders",
       "home_abbr": "CLE",
       "away_abbr": "LV",
-      "line": -4.5,
+      "line": -6,
       "home_bets": 30,
       "home_money": 29,
       "away_bets": 70,
@@ -868,12 +868,12 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T18:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "East Carolina Pirates",
       "away": "Florida Atlantic Owls",
       "home_abbr": "ECU",
       "away_abbr": "FAU",
-      "line": 25.5,
+      "line": -3,
       "home_bets": 49,
       "home_money": 42,
       "away_bets": 51,
@@ -928,7 +928,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T18:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Western Kentucky Hilltoppers",
       "away": "Kennesaw State Owls",
       "home_abbr": "WKU",
@@ -939,7 +939,7 @@
       "away_bets": 52,
       "away_money": 51,
       "home_score": 31,
-      "away_score": 28
+      "away_score": 35
     },
     {
       "id": 289706,
@@ -948,18 +948,18 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T19:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Middle Tennessee Blue Raiders",
       "away": "New Mexico State Aggies",
       "home_abbr": "MTSU",
       "away_abbr": "NMSU",
-      "line": -27.5,
+      "line": -3,
       "home_bets": 72,
       "home_money": 85,
       "away_bets": 28,
       "away_money": 15,
-      "home_score": 42,
-      "away_score": 14
+      "home_score": 49,
+      "away_score": 35
     },
     {
       "id": 289863,
@@ -968,18 +968,18 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T19:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Florida International Panthers",
       "away": "Sam Houston State Bearkats",
       "home_abbr": "FIU",
       "away_abbr": "SHSU",
-      "line": -10.5,
+      "line": -12.5,
       "home_bets": 65,
       "home_money": 77,
       "away_bets": 35,
       "away_money": 23,
-      "home_score": 21,
-      "away_score": 10
+      "home_score": 28,
+      "away_score": 16
     },
     {
       "id": 290220,
@@ -988,7 +988,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T19:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Colorado Buffaloes",
       "away": "UCF Knights",
       "home_abbr": "COLO",
@@ -998,8 +998,8 @@
       "home_money": 50,
       "away_bets": 62,
       "away_money": 50,
-      "home_score": 38,
-      "away_score": 7
+      "home_score": 47,
+      "away_score": 28
     },
     {
       "id": 290221,
@@ -1008,7 +1008,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T19:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Iowa State Cyclones",
       "away": "Kansas State Wildcats",
       "home_abbr": "ISU",
@@ -1018,8 +1018,8 @@
       "home_money": 72,
       "away_bets": 24,
       "away_money": 28,
-      "home_score": 24,
-      "away_score": 13
+      "home_score": 38,
+      "away_score": 20
     },
     {
       "id": 290240,
@@ -1028,7 +1028,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T19:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Rice Owls",
       "away": "Army Black Knights",
       "home_abbr": "RICE",
@@ -1039,7 +1039,7 @@
       "away_bets": 80,
       "away_money": 76,
       "home_score": 17,
-      "away_score": 28
+      "away_score": 35
     },
     {
       "id": 290251,
@@ -1048,7 +1048,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T19:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Georgia State Panthers",
       "away": "Louisiana Ragin' Cajuns",
       "home_abbr": "GAST",
@@ -1058,8 +1058,8 @@
       "home_money": 40,
       "away_bets": 66,
       "away_money": 60,
-      "home_score": 24,
-      "away_score": 33
+      "home_score": 38,
+      "away_score": 40
     },
     {
       "id": 290261,
@@ -1068,17 +1068,17 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T19:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "James Madison Dukes",
       "away": "Coastal Carolina Chanticleers",
       "home_abbr": "JMU",
       "away_abbr": "CC",
-      "line": -35.5,
+      "line": -17.5,
       "home_bets": 64,
       "home_money": 66,
       "away_bets": 36,
       "away_money": 34,
-      "home_score": 45,
+      "home_score": 66,
       "away_score": 10
     },
     {
@@ -1088,18 +1088,18 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T19:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Missouri State Bears",
       "away": "Liberty Flames",
       "home_abbr": "MOST",
       "away_abbr": "LIB",
-      "line": 29.5,
+      "line": 19.5,
       "home_bets": 22,
       "home_money": 17,
       "away_bets": 78,
       "away_money": 83,
-      "home_score": 21,
-      "away_score": 45
+      "home_score": 29,
+      "away_score": 52
     },
     {
       "id": 290238,
@@ -1108,18 +1108,18 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T20:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Virginia Tech Hokies",
       "away": "Virginia Cavaliers",
       "home_abbr": "VT",
       "away_abbr": "UVA",
-      "line": 7.5,
+      "line": -1.5,
       "home_bets": 65,
       "home_money": 75,
       "away_bets": 35,
       "away_money": 25,
-      "home_score": 0,
-      "away_score": 9
+      "home_score": 13,
+      "away_score": 37
     },
     {
       "id": 290256,
@@ -1138,8 +1138,8 @@
       "home_money": 45,
       "away_bets": 49,
       "away_money": 55,
-      "home_score": 7,
-      "away_score": 9
+      "home_score": 21,
+      "away_score": 17
     },
     {
       "id": 290260,
@@ -1148,7 +1148,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T20:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Arkansas State Red Wolves",
       "away": "Troy Trojans",
       "home_abbr": "ARST",
@@ -1158,7 +1158,7 @@
       "home_money": 54,
       "away_bets": 40,
       "away_money": 46,
-      "home_score": 7,
+      "home_score": 21,
       "away_score": 7
     },
     {
@@ -1173,13 +1173,13 @@
       "away": "Tulane Green Wave",
       "home_abbr": "USF",
       "away_abbr": "TULN",
-      "line": -9.5,
+      "line": -2.5,
       "home_bets": 38,
       "home_money": 41,
       "away_bets": 62,
       "away_money": 59,
-      "home_score": 10,
-      "away_score": 7
+      "home_score": 27,
+      "away_score": 24
     },
     {
       "id": 290224,
@@ -1198,8 +1198,8 @@
       "home_money": 59,
       "away_bets": 64,
       "away_money": 41,
-      "home_score": 14,
-      "away_score": 10
+      "home_score": 29,
+      "away_score": 34
     },
     {
       "id": 290226,
@@ -1213,13 +1213,13 @@
       "away": "Cincinnati Bearcats",
       "home_abbr": "BYU",
       "away_abbr": "CIN",
-      "line": -17.5,
+      "line": -31.5,
       "home_bets": 44,
       "home_money": 27,
       "away_bets": 56,
       "away_money": 73,
-      "home_score": 14,
-      "away_score": 3
+      "home_score": 42,
+      "away_score": 10
     },
     {
       "id": 290227,
@@ -1238,8 +1238,8 @@
       "home_money": 47,
       "away_bets": 64,
       "away_money": 53,
-      "home_score": 10,
-      "away_score": 3
+      "home_score": 26,
+      "away_score": 24
     },
     {
       "id": 290229,
@@ -1253,13 +1253,13 @@
       "away": "USC Trojans",
       "home_abbr": "UCLA",
       "away_abbr": "USC",
-      "line": 13.5,
+      "line": 41.5,
       "home_bets": 64,
       "home_money": 61,
       "away_bets": 36,
       "away_money": 39,
-      "home_score": 3,
-      "away_score": 21
+      "home_score": 10,
+      "away_score": 45
     },
     {
       "id": 290232,
@@ -1278,8 +1278,8 @@
       "home_money": 28,
       "away_bets": 61,
       "away_money": 72,
-      "home_score": 7,
-      "away_score": 0
+      "home_score": 13,
+      "away_score": 16
     },
     {
       "id": 290239,
@@ -1293,12 +1293,12 @@
       "away": "Duke Blue Devils",
       "home_abbr": "WF",
       "away_abbr": "DUKE",
-      "line": -6.5,
+      "line": -23.5,
       "home_bets": 71,
       "home_money": 75,
       "away_bets": 29,
       "away_money": 25,
-      "home_score": 0,
+      "home_score": 31,
       "away_score": 7
     },
     {
@@ -1318,8 +1318,8 @@
       "home_money": 68,
       "away_bets": 37,
       "away_money": 32,
-      "home_score": 17,
-      "away_score": 7
+      "home_score": 31,
+      "away_score": 24
     },
     {
       "id": 290262,
@@ -1338,8 +1338,8 @@
       "home_money": 52,
       "away_bets": 61,
       "away_money": 48,
-      "home_score": 0,
-      "away_score": 7
+      "home_score": 14,
+      "away_score": 28
     },
     {
       "id": 290258,
@@ -1358,7 +1358,7 @@
       "home_money": 68,
       "away_bets": 37,
       "away_money": 32,
-      "home_score": 14,
+      "home_score": 56,
       "away_score": 0
     },
     {
@@ -1373,12 +1373,12 @@
       "away": "UAB Blazers",
       "home_abbr": "UNT",
       "away_abbr": "UAB",
-      "line": -2.5,
+      "line": -22.5,
       "home_bets": 78,
       "home_money": 64,
       "away_bets": 22,
       "away_money": 36,
-      "home_score": 0,
+      "home_score": 23,
       "away_score": 0
     },
     {
@@ -1398,8 +1398,8 @@
       "home_money": 31,
       "away_bets": 63,
       "away_money": 69,
-      "home_score": 7,
-      "away_score": 0
+      "home_score": 14,
+      "away_score": 11
     },
     {
       "id": 290264,
@@ -1418,8 +1418,8 @@
       "home_money": 60,
       "away_bets": 52,
       "away_money": 40,
-      "home_score": 3,
-      "away_score": 0
+      "home_score": 20,
+      "away_score": 24
     },
     {
       "id": 309827,
@@ -1428,18 +1428,18 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T23:00:00.000Z",
-      "status": "scheduled",
+      "status": "inprogress",
       "home": "Colorado State Rams",
       "away": "Boise State Broncos",
       "home_abbr": "CSU",
       "away_abbr": "BOISE",
       "line": 21.5,
       "home_bets": 28,
-      "home_money": 63,
+      "home_money": 40,
       "away_bets": 72,
-      "away_money": 37,
-      "home_score": null,
-      "away_score": null
+      "away_money": 60,
+      "home_score": 21,
+      "away_score": 7
     },
     {
       "id": 290243,
@@ -1448,18 +1448,18 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T23:15:00.000Z",
-      "status": "scheduled",
+      "status": "inprogress",
       "home": "Oklahoma State Cowboys",
       "away": "Kansas Jayhawks",
       "home_abbr": "OKST",
       "away_abbr": "KU",
-      "line": -6,
-      "home_bets": 71,
-      "home_money": 61,
-      "away_bets": 29,
-      "away_money": 39,
-      "home_score": null,
-      "away_score": null
+      "line": -6.5,
+      "home_bets": 73,
+      "home_money": 64,
+      "away_bets": 27,
+      "away_money": 36,
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "id": 309828,
@@ -1468,18 +1468,18 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T23:30:00.000Z",
-      "status": "scheduled",
+      "status": "inprogress",
       "home": "Washington State Cougars",
       "away": "San Diego State Aztecs",
       "home_abbr": "WSU",
       "away_abbr": "SDSU",
-      "line": -3.5,
-      "home_bets": 41,
-      "home_money": 75,
-      "away_bets": 59,
-      "away_money": 25,
-      "home_score": null,
-      "away_score": null
+      "line": -3,
+      "home_bets": 48,
+      "home_money": 72,
+      "away_bets": 52,
+      "away_money": 28,
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "id": 290219,
@@ -1495,9 +1495,9 @@
       "away_abbr": "TENN",
       "line": 13.5,
       "home_bets": 22,
-      "home_money": 21,
+      "home_money": 29,
       "away_bets": 78,
-      "away_money": 79,
+      "away_money": 71,
       "home_score": null,
       "away_score": null
     },
@@ -1514,10 +1514,10 @@
       "home_abbr": "IU",
       "away_abbr": "PUR",
       "line": -23.5,
-      "home_bets": 74,
-      "home_money": 74,
-      "away_bets": 26,
-      "away_money": 26,
+      "home_bets": 75,
+      "home_money": 76,
+      "away_bets": 25,
+      "away_money": 24,
       "home_score": null,
       "away_score": null
     },
@@ -1534,9 +1534,9 @@
       "home_abbr": "CAL",
       "away_abbr": "PITT",
       "line": 9.5,
-      "home_bets": 42,
+      "home_bets": 34,
       "home_money": 46,
-      "away_bets": 58,
+      "away_bets": 66,
       "away_money": 54,
       "home_score": null,
       "away_score": null
@@ -1553,11 +1553,11 @@
       "away": "Auburn Tigers",
       "home_abbr": "BAMA",
       "away_abbr": "AUB",
-      "line": -14,
-      "home_bets": 44,
-      "home_money": 37,
-      "away_bets": 56,
-      "away_money": 63,
+      "line": -13.5,
+      "home_bets": 46,
+      "home_money": 39,
+      "away_bets": 54,
+      "away_money": 61,
       "home_score": null,
       "away_score": null
     },
@@ -1574,10 +1574,10 @@
       "home_abbr": "ORE",
       "away_abbr": "WASH",
       "line": -13.5,
-      "home_bets": 57,
-      "home_money": 74,
-      "away_bets": 43,
-      "away_money": 26,
+      "home_bets": 58,
+      "home_money": 68,
+      "away_bets": 42,
+      "away_money": 32,
       "home_score": null,
       "away_score": null
     },
@@ -1593,11 +1593,11 @@
       "away": "Nevada Wolf Pack",
       "home_abbr": "UNLV",
       "away_abbr": "NEV",
-      "line": -4.5,
+      "line": -4,
       "home_bets": 78,
-      "home_money": 73,
+      "home_money": 72,
       "away_bets": 22,
-      "away_money": 27,
+      "away_money": 28,
       "home_score": null,
       "away_score": null
     },
@@ -1614,10 +1614,10 @@
       "home_abbr": "ARI",
       "away_abbr": "ASU",
       "line": -9.5,
-      "home_bets": 63,
-      "home_money": 71,
-      "away_bets": 37,
-      "away_money": 29,
+      "home_bets": 65,
+      "home_money": 64,
+      "away_bets": 35,
+      "away_money": 36,
       "home_score": null,
       "away_score": null
     },
@@ -1634,10 +1634,10 @@
       "home_abbr": "HOU",
       "away_abbr": "BAY",
       "line": -3.5,
-      "home_bets": 74,
-      "home_money": 51,
-      "away_bets": 26,
-      "away_money": 49,
+      "home_bets": 75,
+      "home_money": 54,
+      "away_bets": 25,
+      "away_money": 46,
       "home_score": null,
       "away_score": null
     },
@@ -1654,10 +1654,10 @@
       "home_abbr": "USU",
       "away_abbr": "TXST",
       "line": 7.5,
-      "home_bets": 38,
-      "home_money": 71,
-      "away_bets": 62,
-      "away_money": 29,
+      "home_bets": 36,
+      "home_money": 69,
+      "away_bets": 64,
+      "away_money": 31,
       "home_score": null,
       "away_score": null
     },
@@ -1674,10 +1674,10 @@
       "home_abbr": "FRES",
       "away_abbr": "ORST",
       "line": -1.5,
-      "home_bets": 46,
-      "home_money": 41,
-      "away_bets": 54,
-      "away_money": 59,
+      "home_bets": 43,
+      "home_money": 35,
+      "away_bets": 57,
+      "away_money": 65,
       "home_score": null,
       "away_score": null
     },
@@ -1694,10 +1694,10 @@
       "home_abbr": "HAW",
       "away_abbr": "SAC",
       "line": -13.5,
-      "home_bets": 53,
-      "home_money": 66,
-      "away_bets": 47,
-      "away_money": 34,
+      "home_bets": 57,
+      "home_money": 71,
+      "away_bets": 43,
+      "away_money": 29,
       "home_score": null,
       "away_score": null
     }

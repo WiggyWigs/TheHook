@@ -6239,6 +6239,18 @@
     "home": "Rutgers Scarlet Knights",
     "start_time": "2026-11-28T21:15:00.000Z"
   },
+  "NCAAF:290243": {
+    "line": -6,
+    "home_bets": 71,
+    "home_money": 61,
+    "away_bets": 29,
+    "away_money": 39,
+    "frozen_at": "2026-11-28T21:31:28+00:00",
+    "frozen_for": "kickoff",
+    "away": "Kansas Jayhawks",
+    "home": "Oklahoma State Cowboys",
+    "start_time": "2026-11-28T23:15:00.000Z"
+  },
   "NCAAF:290247": {
     "line": 24.5,
     "home_bets": 49,
@@ -6550,6 +6562,30 @@
     "away": "Kennesaw State Owls",
     "home": "Western Kentucky Hilltoppers",
     "start_time": "2026-11-28T18:00:00.000Z"
+  },
+  "NCAAF:309827": {
+    "line": 21.5,
+    "home_bets": 28,
+    "home_money": 63,
+    "away_bets": 72,
+    "away_money": 37,
+    "frozen_at": "2026-11-28T21:31:28+00:00",
+    "frozen_for": "kickoff",
+    "away": "Boise State Broncos",
+    "home": "Colorado State Rams",
+    "start_time": "2026-11-28T23:00:00.000Z"
+  },
+  "NCAAF:309828": {
+    "line": -3.5,
+    "home_bets": 41,
+    "home_money": 75,
+    "away_bets": 59,
+    "away_money": 25,
+    "frozen_at": "2026-11-28T21:31:28+00:00",
+    "frozen_for": "kickoff",
+    "away": "San Diego State Aztecs",
+    "home": "Washington State Cougars",
+    "start_time": "2026-11-28T23:30:00.000Z"
   },
   "NFL:290805": {
     "line": -8.5,

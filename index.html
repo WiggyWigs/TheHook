@@ -614,8 +614,9 @@
           badge = `<span class="result ${res}" title="At the kickoff line ${fmtSpread(spread)}">${res}</span>`;
           score = ` · Final ${esc(r.away_abbr)} ${r.away_score}-${r.home_score} ${esc(r.home_abbr)} (graded at kickoff line ${esc(r[lineSide + "_abbr"])} ${fmtSpread(spread)})`;
         }
-        return `<li>${badge}<span class="pick">${esc(team)} ${fmtSpread(spread)}</span>
-          <span class="meta">line side · ${t.money}% of the money on ${esc(moneyTeam)} (${t.tickets}% of the tickets) · ${esc(r.league)} ·
+        const ha = (side) => (side === "home" ? "(H)" : "(A)");
+        return `<li>${badge}<span class="pick">${esc(team)} ${ha(lineSide)} ${fmtSpread(spread)}</span>
+          <span class="meta">line side · ${t.money}% of the money on ${esc(moneyTeam)} ${ha(t.side)} (${t.tickets}% of the tickets) · ${esc(r.league)} ·
           line moved ${t.move} pts away from them: ${esc(t.moveText)} · Kickoff ${fmtKickoff(r.start)}${score}</span></li>`;
       })
       .join("");

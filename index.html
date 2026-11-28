@@ -148,6 +148,13 @@
   #season-table td:first-child { font-weight: 700; }
   #trap-splits-table td, #trap-splits-table th { text-align: center; }
   #trap-splits-table td.split-name { text-align: left; font-weight: 600; }
+  #trap-splits-table thead th[data-key] { cursor: pointer; white-space: nowrap; user-select: none; }
+  #trap-splits-table .arrow { display: inline-block; width: 0.9em; color: var(--amber); }
+  #trap-splits-table .filter-row th { cursor: default; padding-top: 0; }
+  #trap-splits-table .filter-row select { max-width: 100%; font-size: 0.8rem; }
+  #trap-splits-table .split-filters select { margin: 0 0.15rem 0.25rem; }
+  .reset-btn { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 4px; padding: 0.2rem 0.6rem; font-size: 0.8rem; cursor: pointer; }
+  .reset-btn:hover { color: var(--amber); border-color: var(--amber); }
   .splits-controls { margin: 0 0 0.75rem; font-size: 0.85rem; color: var(--muted); }
   .season-games { margin-top: 0.75rem; font-size: 0.85rem; }
   .season-games summary { cursor: pointer; color: var(--muted); margin-bottom: 0.5rem; }
@@ -314,7 +321,27 @@
   </div>
   <div class="table-wrap">
     <table id="trap-splits-table">
-      <thead><tr><th>Side</th><th>Split</th><th>Games</th><th>Straight</th><th>Tease +4</th><th>Tease +5</th><th>Tease +6</th></tr></thead>
+      <thead>
+        <tr>
+          <th data-key="side" data-type="string">Side<span class="arrow"></span></th>
+          <th data-key="split" data-type="string">Split<span class="arrow"></span></th>
+          <th data-key="n" data-type="number">Games<span class="arrow"></span></th>
+          <th data-key="straight" data-type="number">Straight<span class="arrow"></span></th>
+          <th data-key="t4" data-type="number">Tease +4<span class="arrow"></span></th>
+          <th data-key="t5" data-type="number">Tease +5<span class="arrow"></span></th>
+          <th data-key="t6" data-type="number">Tease +6<span class="arrow"></span></th>
+        </tr>
+        <tr class="filter-row">
+          <th><select id="tsf-side" aria-label="Filter by side"><option value="">All</option><option>Line side</option><option>Money side</option></select></th>
+          <th class="split-filters">
+            <select id="tsf-ha" aria-label="Filter by home or away"><option value="">Home/Away</option><option>Home</option><option>Away</option></select>
+            <select id="tsf-fd" aria-label="Filter by favorite or underdog"><option value="">Fav/Dog</option><option>Favorite</option><option>Underdog</option></select>
+            <select id="tsf-size" aria-label="Filter by size of the line"><option value="">Line size</option><option>Line under 7</option><option>Line 7 - 13.5</option><option>Line 14+</option></select>
+          </th>
+          <th><select id="tsf-min" aria-label="Minimum games"><option value="10">10+</option><option value="15">15+</option><option value="20">20+</option><option value="30">30+</option></select></th>
+          <th colspan="4"><button type="button" id="tsf-reset" class="reset-btn">Reset filters &amp; sort</button></th>
+        </tr>
+      </thead>
       <tbody></tbody>
     </table>
   </div>
@@ -742,25 +769,74 @@
         }
       }
     }
-    const fmtRec = ([w, l, p]) => `${w}-${l}${p ? `-${p}` : ""} (${w + l ? ((100 * w) / (w + l)).toFixed(0) : "-"}%)`;
-    const shown = [...cells.values()]
-      .filter((c) => c.n >= MIN_SPLIT_GAMES)
-      .sort((a, b) => (a.sideKind === b.sideKind ? 0 : a.sideKind === "Line side" ? -1 : 1)
-        || a.parts.length - b.parts.length || b.n - a.n || a.parts.join().localeCompare(b.parts.join()));
-    document.querySelector("#trap-splits-table tbody").innerHTML = shown.map((c) => `
-      <tr><td>${c.sideKind}</td><td class="split-name">${esc(c.parts.join(" · ") || "All trap games")}</td><td>${c.n}</td>
-        <td>${fmtRec(c.straight)}</td>${c.tease.map((t) => `<td>${fmtRec(t)}</td>`).join("")}</tr>`).join("");
+    splitsCells = [...cells.values()];
     const leagueName = { NCAAF: "College", NFL: "NFL", ALL: "College and NFL" }[splitsLeague];
     document.getElementById("trap-splits-note").textContent =
       `${leagueName}: ${trapGraded} graded trap games${trapPending ? ` (${trapPending} not final yet)` : ""}. Each game is graded on both the line side ` +
       `(the team the line moved toward) and the money side, at DraftKings' line at kickoff. Tease columns move the line 4, 5 or 6 points toward that team. ` +
-      `A split only shows once it has ${MIN_SPLIT_GAMES}+ graded games. Splits overlap (a game sits in several rows) and the money side mirrors the line side. ` +
+      `Splits only show once they have the minimum games set under Games (10+ by default). Click a header to sort; use the boxes under the headers to filter. ` +
+      `Splits overlap (a game sits in several rows) and the money side mirrors the line side. ` +
       `A 2-team teaser needs roughly 72-74% a leg to break even, and records under ~100 games are noise.`;
-    const noneEl = document.getElementById("trap-splits-none");
-    noneEl.textContent = `No split has ${MIN_SPLIT_GAMES} graded trap games yet.`;
-    noneEl.style.display = shown.length ? "none" : "block";
     document.getElementById("trap-splits").style.display = "block";
+    drawSplits();
   }
+
+  // Sort + filter state for the Trap Splits table. Default order: line side first, fewest
+  // cuts first, most games first.
+  let splitsCells = [];
+  let splitsSort = { key: null, dir: "desc" };
+  const pctOf = ([w, l]) => (w + l ? w / (w + l) : -1);
+  const splitValue = (c, key) => ({
+    side: c.sideKind, split: c.parts.join(" · "), n: c.n,
+    straight: pctOf(c.straight), t4: pctOf(c.tease[0]), t5: pctOf(c.tease[1]), t6: pctOf(c.tease[2]),
+  })[key];
+
+  function drawSplits() {
+    const val = (id) => document.getElementById(id).value;
+    const side = val("tsf-side"), ha = val("tsf-ha"), fd = val("tsf-fd"), size = val("tsf-size"), min = Number(val("tsf-min"));
+    const fmtRec = ([w, l, p]) => `${w}-${l}${p ? `-${p}` : ""} (${w + l ? ((100 * w) / (w + l)).toFixed(0) : "-"}%)`;
+    const shown = splitsCells.filter((c) => c.n >= min
+      && (!side || c.sideKind === side)
+      && (!ha || c.parts.includes(ha))
+      && (!fd || c.parts.includes(fd))
+      && (!size || c.parts.includes(size)));
+    if (splitsSort.key) {
+      const type = splitsSort.key === "side" || splitsSort.key === "split" ? "string" : "number";
+      const dir = splitsSort.dir === "asc" ? 1 : -1;
+      shown.sort((a, b) => {
+        const x = splitValue(a, splitsSort.key), y = splitValue(b, splitsSort.key);
+        const r = type === "string" ? String(x).localeCompare(String(y)) : x - y;
+        return r * dir || b.n - a.n || a.parts.join().localeCompare(b.parts.join());
+      });
+    } else {
+      shown.sort((a, b) => (a.sideKind === b.sideKind ? 0 : a.sideKind === "Line side" ? -1 : 1)
+        || a.parts.length - b.parts.length || b.n - a.n || a.parts.join().localeCompare(b.parts.join()));
+    }
+    document.querySelector("#trap-splits-table tbody").innerHTML = shown.map((c) => `
+      <tr><td>${c.sideKind}</td><td class="split-name">${esc(c.parts.join(" · ") || "All trap games")}</td><td>${c.n}</td>
+        <td>${fmtRec(c.straight)}</td>${c.tease.map((t) => `<td>${fmtRec(t)}</td>`).join("")}</tr>`).join("");
+    document.querySelectorAll("#trap-splits-table thead th[data-key]").forEach((th) => {
+      th.querySelector(".arrow").textContent = th.dataset.key === splitsSort.key ? (splitsSort.dir === "asc" ? "▲" : "▼") : "";
+    });
+    const noneEl = document.getElementById("trap-splits-none");
+    noneEl.textContent = splitsCells.length ? "No split matches those filters." : `No split has ${MIN_SPLIT_GAMES} graded trap games yet.`;
+    noneEl.style.display = shown.length ? "none" : "block";
+  }
+  document.querySelectorAll("#trap-splits-table thead th[data-key]").forEach((th) => {
+    th.addEventListener("click", () => {
+      const key = th.dataset.key;
+      splitsSort = splitsSort.key === key
+        ? { key, dir: splitsSort.dir === "asc" ? "desc" : "asc" }
+        : { key, dir: th.dataset.type === "string" ? "asc" : "desc" };
+      drawSplits();
+    });
+  });
+  document.querySelectorAll("#trap-splits-table .filter-row select").forEach((sel) => sel.addEventListener("change", drawSplits));
+  document.getElementById("tsf-reset").addEventListener("click", () => {
+    document.querySelectorAll("#trap-splits-table .filter-row select").forEach((sel) => { sel.selectedIndex = 0; });
+    splitsSort = { key: null, dir: "desc" };
+    drawSplits();
+  });
   document.getElementById("trap-splits-league").value = splitsLeague;
   document.getElementById("trap-splits-league").addEventListener("change", (e) => {
     splitsLeague = e.target.value;

@@ -175,7 +175,7 @@
     border: 1px solid var(--amber); border-radius: 6px;
     padding: 0.5rem 0.65rem; font-size: 0.8rem; line-height: 1.4; text-align: left;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); pointer-events: none;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); pointer-events: none; white-space: pre-line;
   }
   .dot { cursor: help; }
   #team-search {
@@ -668,7 +668,12 @@
         }
         const ha = (side) => (side === "home" ? "(H)" : "(A)");
         // * on the pick when its split is 80%+ straight up over 10+ games (see Trap Splits below)
-        const starTip = (c) => c ? `${c.sideKind} · ${c.parts.join(" · ") || "All trap games"}: ${c.straight[0]}-${c.straight[1]}${c.straight[2] ? `-${c.straight[2]}` : ""} straight up over ${c.n} games` : "";
+        const starTip = (c) => {
+          if (!c) return "";
+          const rec = ([w, l, pu]) => `${w}-${l}${pu ? `-${pu}` : ""} (${w + l ? Math.round((100 * w) / (w + l)) : 0}%)`;
+          return `${c.sideKind} · ${c.parts.join(" · ") || "All trap games"} (${c.n} games)\n` +
+            `Straight: ${rec(c.straight)}\n` + SPLIT_TEASES.map((t, k) => `Tease +${t}: ${rec(c.tease[k])}`).join("\n");
+        };
         const lineStar = trapStarFor(r, "Line side", lineSide), moneyStar = trapStarFor(r, "Money side", t.side);
         if (lineStar || moneyStar) starred++;
         const pickText = `${esc(team)} ${ha(lineSide)} ${fmtSpread(spread)}`;

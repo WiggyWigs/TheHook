@@ -148,6 +148,7 @@
   #season-table td:first-child { font-weight: 700; }
   #trap-splits-table td, #trap-splits-table th { text-align: center; }
   #trap-splits-table td.split-name { text-align: left; font-weight: 600; }
+  .starred { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
   #trap-splits-table thead th[data-key] { cursor: pointer; white-space: nowrap; user-select: none; }
   #trap-splits-table .arrow { display: inline-block; width: 0.9em; color: var(--amber); }
   #trap-splits-table .filter-row th { cursor: default; padding-top: 0; }
@@ -228,6 +229,7 @@
     </label>
   </div>
   <ol id="traps-list"></ol>
+  <p class="season-note" id="traps-star-note" style="display:none;"></p>
   <p class="none" id="traps-none" style="display:none;"></p>
 </div>
 
@@ -647,6 +649,7 @@
     const best = rows
       .filter((r) => r.trapInfo)
       .sort(trapSort === "start" ? byStart : byMove);
+    let starred = 0;
     document.getElementById("traps-list").innerHTML = best
       .map((r) => {
         const t = r.trapInfo;
@@ -664,11 +667,20 @@
           score = ` · Final ${esc(r.away_abbr)} ${r.away_score}-${r.home_score} ${esc(r.home_abbr)} (graded at kickoff line ${esc(r[lineSide + "_abbr"])} ${fmtSpread(spread)})`;
         }
         const ha = (side) => (side === "home" ? "(H)" : "(A)");
-        return `<li>${badge}<span class="pick">${esc(team)} ${ha(lineSide)} ${fmtSpread(spread)}</span>
-          <span class="meta">line side · ${t.money}% of the money on ${esc(moneyTeam)} ${ha(t.side)} (${t.tickets}% of the tickets) · ${esc(r.league)} ·
+        // * on the pick when its split is 80%+ straight up over 10+ games (see Trap Splits below)
+        const starTip = (c) => c ? `${c.sideKind} · ${c.parts.join(" · ") || "All trap games"}: ${c.straight[0]}-${c.straight[1]}${c.straight[2] ? `-${c.straight[2]}` : ""} straight up over ${c.n} games` : "";
+        const lineStar = trapStarFor(r, "Line side", lineSide), moneyStar = trapStarFor(r, "Money side", t.side);
+        if (lineStar || moneyStar) starred++;
+        const pickText = `${esc(team)} ${ha(lineSide)} ${fmtSpread(spread)}`;
+        const moneyText = `${esc(moneyTeam)} ${ha(t.side)}`;
+        return `<li>${badge}<span class="pick${lineStar ? " starred" : ""}"${lineStar ? ` data-tip="${esc(starTip(lineStar))}" tabindex="0"` : ""}>${lineStar ? `*${pickText}*` : pickText}</span>
+          <span class="meta">line side · ${t.money}% of the money on ${moneyStar ? `<span class="starred" data-tip="${esc(starTip(moneyStar))}" tabindex="0">*${moneyText}*</span>` : moneyText} (${t.tickets}% of the tickets) · ${esc(r.league)} ·
           line moved ${t.move} pts away from them: ${esc(t.moveText)} · Kickoff ${fmtKickoff(r.start)}${score}</span></li>`;
       })
       .join("");
+    const starNote = document.getElementById("traps-star-note");
+    starNote.textContent = `* = this pick is in a Trap Splits bucket that is ${STAR_MIN_PCT * 100}%+ straight up over ${MIN_SPLIT_GAMES}+ games (tap or hover for the bucket). A starred money-side team means that side's bucket qualified instead. Small samples - see Trap Splits below.`;
+    starNote.style.display = starred ? "block" : "none";
     const noneEl = document.getElementById("traps-none");
     noneEl.textContent = "No game meets Trap right now (over 60% of the money, DraftKings moved 1+ point the other way since Tuesday).";
     noneEl.style.display = best.length ? "none" : "block";
@@ -740,12 +752,12 @@
     if (saved === "NFL" || saved === "ALL" || saved === "NCAAF") splitsLeague = saved;
   } catch (e) { /* default - fine */ }
 
-  function renderSplits(games, threshold, ticketCut, edgeData) {
-    splitsArgs = [games, threshold, ticketCut, edgeData];
+  // Tally every graded trap game for one league (or "ALL") into split cells.
+  function tallySplits(games, league, threshold, ticketCut, edgeData) {
     const cells = new Map();
     let trapGraded = 0, trapPending = 0;
     for (const r of games) {
-      if (splitsLeague !== "ALL" && r.league !== splitsLeague) continue;
+      if (league !== "ALL" && r.league !== league) continue;
       const row = toRow({ ...r, status: r.final ? "complete" : "scheduled" }, threshold, edgeData, ticketCut);
       const trap = row.angles.find((a) => a.key === "trap");
       if (!trap || !trap.met) continue;
@@ -769,6 +781,47 @@
         }
       }
     }
+    return { cells, trapGraded, trapPending };
+  }
+
+  // Starred picks: a split with MIN_SPLIT_GAMES+ graded games and STAR_MIN_PCT+ straight-up
+  // wins (per league) puts a * on the pick of any current trap game that falls inside it.
+  const STAR_MIN_PCT = 0.8;
+  let trapStarCells = new Map();
+  function setTrapStars(record, threshold, ticketCut, edgeData) {
+    trapStarCells = new Map();
+    const games = Object.values(record || {});
+    for (const league of ["NCAAF", "NFL"]) {
+      const { cells } = tallySplits(games, league, threshold, ticketCut, edgeData);
+      for (const c of cells.values()) {
+        const [w, l] = c.straight;
+        if (c.n >= MIN_SPLIT_GAMES && w + l && w / (w + l) >= STAR_MIN_PCT) {
+          const key = [league, c.sideKind, ...["Home", "Away"].map((x) => c.parts.includes(x) ? x : ""),
+            ...["Favorite", "Underdog"].map((x) => c.parts.includes(x) ? x : ""),
+            c.parts.find((x) => x.startsWith("Line ")) || ""].join("|");
+          trapStarCells.set(key, c);
+        }
+      }
+    }
+  }
+  // The best starred split a trap pick falls in, or null. sideKind: "Line side" | "Money side".
+  function trapStarFor(r, sideKind, side) {
+    if (r.line === null || r.line === undefined) return null;
+    const sideLine = side === "home" ? r.line : -r.line;
+    const ha = side === "home" ? "Home" : "Away";
+    const fd = sideLine < 0 ? "Favorite" : sideLine > 0 ? "Underdog" : null;
+    const band = SIZE_BANDS.find(([, test]) => test(Math.abs(r.line)))[0];
+    let best = null;
+    for (const h of ["", ha]) for (const f of (fd ? ["", fd] : [""])) for (const b of ["", band]) {
+      const c = trapStarCells.get([r.league, sideKind, h === "Home" ? "Home" : "", h === "Away" ? "Away" : "", f === "Favorite" ? "Favorite" : "", f === "Underdog" ? "Underdog" : "", b].join("|"));
+      if (c && (!best || c.straight[0] / (c.straight[0] + c.straight[1]) > best.straight[0] / (best.straight[0] + best.straight[1]))) best = c;
+    }
+    return best;
+  }
+
+  function renderSplits(games, threshold, ticketCut, edgeData) {
+    splitsArgs = [games, threshold, ticketCut, edgeData];
+    const { cells, trapGraded, trapPending } = tallySplits(games, splitsLeague, threshold, ticketCut, edgeData);
     splitsCells = [...cells.values()];
     const leagueName = { NCAAF: "College", NFL: "NFL", ALL: "College and NFL" }[splitsLeague];
     document.getElementById("trap-splits-note").textContent =
@@ -923,6 +976,7 @@
       try { localStorage.setItem("hookTrapSort", trapSort); } catch (e) { /* not remembered - fine */ }
       renderTraps(trapRows);
     });
+    setTrapStars(seasonRecord, threshold, ticketCut, edgeData);
     renderTraps(rows);
     renderSeason(seasonRecord, threshold, ticketCut, edgeData);
     const games = renderGames(rows);

@@ -148,6 +148,7 @@
   #season-table td:first-child { font-weight: 700; }
   #trap-splits-table td, #trap-splits-table th { text-align: center; }
   #trap-splits-table td.split-name { text-align: left; font-weight: 600; }
+  .starred { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
   #trap-splits-table thead th[data-key] { cursor: pointer; white-space: nowrap; user-select: none; }
   #trap-splits-table .arrow { display: inline-block; width: 0.9em; color: var(--amber); }
   #trap-splits-table .filter-row th { cursor: default; padding-top: 0; }
@@ -672,13 +673,13 @@
         if (lineStar || moneyStar) starred++;
         const pickText = `${esc(team)} ${ha(lineSide)} ${fmtSpread(spread)}`;
         const moneyText = `${esc(moneyTeam)} ${ha(t.side)}`;
-        return `<li>${badge}<span class="pick"${lineStar ? ` title="${esc(starTip(lineStar))}"` : ""}>${lineStar ? `*${pickText}*` : pickText}</span>
-          <span class="meta">line side · ${t.money}% of the money on ${moneyStar ? `<span title="${esc(starTip(moneyStar))}">*${moneyText}*</span>` : moneyText} (${t.tickets}% of the tickets) · ${esc(r.league)} ·
+        return `<li>${badge}<span class="pick${lineStar ? " starred" : ""}"${lineStar ? ` data-tip="${esc(starTip(lineStar))}" tabindex="0"` : ""}>${lineStar ? `*${pickText}*` : pickText}</span>
+          <span class="meta">line side · ${t.money}% of the money on ${moneyStar ? `<span class="starred" data-tip="${esc(starTip(moneyStar))}" tabindex="0">*${moneyText}*</span>` : moneyText} (${t.tickets}% of the tickets) · ${esc(r.league)} ·
           line moved ${t.move} pts away from them: ${esc(t.moveText)} · Kickoff ${fmtKickoff(r.start)}${score}</span></li>`;
       })
       .join("");
     const starNote = document.getElementById("traps-star-note");
-    starNote.textContent = `* = this pick is in a Trap Splits bucket that is ${STAR_MIN_PCT * 100}%+ straight up over ${MIN_SPLIT_GAMES}+ games (hover for the bucket). A starred money-side team means that side's bucket qualified instead. Small samples - see Trap Splits below.`;
+    starNote.textContent = `* = this pick is in a Trap Splits bucket that is ${STAR_MIN_PCT * 100}%+ straight up over ${MIN_SPLIT_GAMES}+ games (tap or hover for the bucket). A starred money-side team means that side's bucket qualified instead. Small samples - see Trap Splits below.`;
     starNote.style.display = starred ? "block" : "none";
     const noneEl = document.getElementById("traps-none");
     noneEl.textContent = "No game meets Trap right now (over 60% of the money, DraftKings moved 1+ point the other way since Tuesday).";

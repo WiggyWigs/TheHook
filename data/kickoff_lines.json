@@ -6023,6 +6023,18 @@
     "home": "Ball State Cardinals",
     "start_time": "2026-11-28T17:00:00.000Z"
   },
+  "NCAAF:290219": {
+    "line": 13.5,
+    "home_bets": 22,
+    "home_money": 29,
+    "away_bets": 78,
+    "away_money": 71,
+    "frozen_at": "2026-11-28T23:46:22+00:00",
+    "frozen_for": "kickoff",
+    "away": "Tennessee Volunteers",
+    "home": "Vanderbilt Commodores",
+    "start_time": "2026-11-29T00:00:00.000Z"
+  },
   "NCAAF:290220": {
     "line": -2.5,
     "home_bets": 33,
@@ -6082,6 +6094,18 @@
     "away": "SMU Mustangs",
     "home": "Stanford Cardinal",
     "start_time": "2026-11-28T20:30:00.000Z"
+  },
+  "NCAAF:290225": {
+    "line": -23.5,
+    "home_bets": 75,
+    "home_money": 76,
+    "away_bets": 25,
+    "away_money": 24,
+    "frozen_at": "2026-11-28T23:46:22+00:00",
+    "frozen_for": "kickoff",
+    "away": "Purdue Boilermakers",
+    "home": "Indiana Hoosiers",
+    "start_time": "2026-11-29T00:00:00.000Z"
   },
   "NCAAF:290226": {
     "line": -17.5,

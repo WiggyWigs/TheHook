@@ -14475,6 +14475,28 @@
     "away_score": 34,
     "final": true
   },
+  "NFL:291002": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 12,
+    "week_id": "2026-11-30",
+    "start_time": "2026-11-30T01:20:00.000Z",
+    "home": "Cleveland Browns",
+    "away": "Las Vegas Raiders",
+    "home_abbr": "CLE",
+    "away_abbr": "LV",
+    "tue_line": -4.5,
+    "line": -6.5,
+    "home_bets": 32,
+    "home_money": 32,
+    "away_bets": 68,
+    "away_money": 68,
+    "frozen_at": "2026-11-30T01:10:25+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 13,
+    "away_score": 16,
+    "final": true
+  },
   "NFL:291003": {
     "league": "NFL",
     "season": 2026,

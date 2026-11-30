@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-11-30T01:10:25+00:00",
+  "pulled_at": "2026-11-30T13:06:45+00:00",
   "edge_threshold": 15,
   "games": [
     {
@@ -1918,7 +1918,7 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-30T01:20:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Cleveland Browns",
       "away": "Las Vegas Raiders",
       "home_abbr": "CLE",
@@ -1928,8 +1928,10 @@
       "home_money": 32,
       "away_bets": 68,
       "away_money": 68,
-      "home_score": null,
-      "away_score": null,
+      "home_score": 13,
+      "away_score": 16,
+      "frozen_at": "2026-11-30T01:10:25+00:00",
+      "frozen_for": "kickoff",
       "tue_line": -4.5
     },
     {
@@ -1944,11 +1946,11 @@
       "away": "Carolina Panthers",
       "home_abbr": "TB",
       "away_abbr": "CAR",
-      "line": -3,
-      "home_bets": 38,
-      "home_money": 40,
-      "away_bets": 62,
-      "away_money": 60,
+      "line": -3.5,
+      "home_bets": 37,
+      "home_money": 46,
+      "away_bets": 63,
+      "away_money": 54,
       "home_score": null,
       "away_score": null,
       "tue_line": -3

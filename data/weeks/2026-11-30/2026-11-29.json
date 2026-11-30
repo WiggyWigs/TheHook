@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-11-29T17:28:40+00:00",
+  "pulled_at": "2026-11-30T01:10:25+00:00",
   "games": [
     {
       "id": 290825,
@@ -108,18 +108,18 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Cincinnati Bengals",
       "away": "New Orleans Saints",
       "home_abbr": "CIN",
       "away_abbr": "NO",
-      "line": -9.5,
+      "line": -8.5,
       "home_bets": 87,
       "home_money": 83,
       "away_bets": 13,
       "away_money": 17,
-      "home_score": null,
-      "away_score": null
+      "home_score": 19,
+      "away_score": 9
     },
     {
       "id": 290998,
@@ -128,7 +128,7 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Miami Dolphins",
       "away": "New York Jets",
       "home_abbr": "MIA",
@@ -138,8 +138,8 @@
       "home_money": 49,
       "away_bets": 51,
       "away_money": 51,
-      "home_score": null,
-      "away_score": null
+      "home_score": 12,
+      "away_score": 23
     },
     {
       "id": 290999,
@@ -148,7 +148,7 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Houston Texans",
       "away": "Baltimore Ravens",
       "home_abbr": "HOU",
@@ -158,8 +158,8 @@
       "home_money": 55,
       "away_bets": 47,
       "away_money": 45,
-      "home_score": null,
-      "away_score": null
+      "home_score": 26,
+      "away_score": 23
     },
     {
       "id": 291000,
@@ -168,7 +168,7 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Minnesota Vikings",
       "away": "Atlanta Falcons",
       "home_abbr": "MIN",
@@ -178,8 +178,8 @@
       "home_money": 77,
       "away_bets": 23,
       "away_money": 23,
-      "home_score": null,
-      "away_score": null
+      "home_score": 28,
+      "away_score": 14
     },
     {
       "id": 291001,
@@ -188,7 +188,7 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Indianapolis Colts",
       "away": "New York Giants",
       "home_abbr": "IND",
@@ -198,8 +198,8 @@
       "home_money": 35,
       "away_bets": 74,
       "away_money": 65,
-      "home_score": null,
-      "away_score": null
+      "home_score": 30,
+      "away_score": 34
     },
     {
       "id": 291003,
@@ -208,7 +208,7 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T18:00:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Jacksonville Jaguars",
       "away": "Tennessee Titans",
       "home_abbr": "JAC",
@@ -218,8 +218,8 @@
       "home_money": 83,
       "away_bets": 18,
       "away_money": 17,
-      "home_score": null,
-      "away_score": null
+      "home_score": 37,
+      "away_score": 20
     },
     {
       "id": 291006,
@@ -228,18 +228,18 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T21:05:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Los Angeles Chargers",
       "away": "New England Patriots",
       "home_abbr": "LAC",
       "away_abbr": "NE",
       "line": 3,
       "home_bets": 45,
-      "home_money": 43,
+      "home_money": 44,
       "away_bets": 55,
-      "away_money": 57,
-      "home_score": null,
-      "away_score": null
+      "away_money": 56,
+      "home_score": 10,
+      "away_score": 35
     },
     {
       "id": 291004,
@@ -248,18 +248,18 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T21:25:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Arizona Cardinals",
       "away": "Washington Commanders",
       "home_abbr": "ARI",
       "away_abbr": "WAS",
       "line": 6.5,
       "home_bets": 17,
-      "home_money": 16,
+      "home_money": 17,
       "away_bets": 83,
-      "away_money": 84,
-      "home_score": null,
-      "away_score": null
+      "away_money": 83,
+      "home_score": 17,
+      "away_score": 27
     },
     {
       "id": 291005,
@@ -268,18 +268,18 @@
       "an_week": 12,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T21:25:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "San Francisco 49ers",
       "away": "Seattle Seahawks",
       "home_abbr": "SF",
       "away_abbr": "SEA",
       "line": 1.5,
-      "home_bets": 63,
+      "home_bets": 60,
       "home_money": 58,
-      "away_bets": 37,
+      "away_bets": 40,
       "away_money": 42,
-      "home_score": null,
-      "away_score": null
+      "home_score": 20,
+      "away_score": 17
     },
     {
       "id": 291002,
@@ -293,11 +293,11 @@
       "away": "Las Vegas Raiders",
       "home_abbr": "CLE",
       "away_abbr": "LV",
-      "line": -6,
-      "home_bets": 31,
-      "home_money": 27,
-      "away_bets": 69,
-      "away_money": 73,
+      "line": -6.5,
+      "home_bets": 32,
+      "home_money": 32,
+      "away_bets": 68,
+      "away_money": 68,
       "home_score": null,
       "away_score": null
     },
@@ -315,9 +315,9 @@
       "away_abbr": "CAR",
       "line": -3,
       "home_bets": 38,
-      "home_money": 42,
+      "home_money": 40,
       "away_bets": 62,
-      "away_money": 58,
+      "away_money": 60,
       "home_score": null,
       "away_score": null
     }

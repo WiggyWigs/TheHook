@@ -8267,6 +8267,18 @@
     "home": "Los Angeles Chargers",
     "start_time": "2026-11-29T21:05:00.000Z"
   },
+  "NFL:291007": {
+    "line": -3.5,
+    "home_bets": 37,
+    "home_money": 46,
+    "away_bets": 63,
+    "away_money": 54,
+    "frozen_at": "2026-11-30T13:06:45+00:00",
+    "frozen_for": "kickoff",
+    "away": "Carolina Panthers",
+    "home": "Tampa Bay Buccaneers",
+    "start_time": "2026-12-01T01:15:00.000Z"
+  },
   "NFL:291123": {
     "line": 3.5,
     "home_bets": 33,

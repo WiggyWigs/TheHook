@@ -3478,6 +3478,76 @@
     "away": "Oregon State Beavers",
     "home": "Fresno State Bulldogs"
   },
+  "NCAAF:309831": {
+    "week_id": "2026-12-07",
+    "line": -13.5,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "Jacksonville State Gamecocks",
+    "home": "Liberty Flames"
+  },
+  "NCAAF:309832": {
+    "week_id": "2026-12-07",
+    "line": -16.5,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "San Diego State Aztecs",
+    "home": "Boise State Broncos"
+  },
+  "NCAAF:309833": {
+    "week_id": "2026-12-07",
+    "line": -3.5,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "Wake Forest Demon Deacons",
+    "home": "Miami (FL) Hurricanes"
+  },
+  "NCAAF:309973": {
+    "week_id": "2026-12-07",
+    "line": -2.5,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "Texas Tech Red Raiders",
+    "home": "Utah Utes"
+  },
+  "NCAAF:309978": {
+    "week_id": "2026-12-07",
+    "line": 7.5,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "Toledo Rockets",
+    "home": "Buffalo Bulls"
+  },
+  "NCAAF:309985": {
+    "week_id": "2026-12-07",
+    "line": -9.5,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "Texas Longhorns",
+    "home": "Georgia Bulldogs"
+  },
+  "NCAAF:310022": {
+    "week_id": "2026-12-07",
+    "line": -2.5,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "Louisiana Tech Bulldogs",
+    "home": "Georgia Southern Eagles"
+  },
+  "NCAAF:310024": {
+    "week_id": "2026-12-07",
+    "line": -7.5,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "North Texas Mean Green",
+    "home": "UTSA Roadrunners"
+  },
+  "NCAAF:310055": {
+    "week_id": "2026-12-07",
+    "line": 14,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "Indiana Hoosiers",
+    "home": "UCLA Bruins"
+  },
+  "NCAAF:310091": {
+    "week_id": "2026-12-07",
+    "line": -7,
+    "taken_at": "2026-12-01T05:35:38+00:00",
+    "away": "North Dakota State Bison",
+    "home": "New Mexico Lobos"
+  },
   "NFL:290805": {
     "week_id": "2026-11-30",
     "line": -8.5,

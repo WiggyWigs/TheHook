@@ -158,12 +158,25 @@ def record_tuesday_lines(games, now, store):
         print(f"Tuesday line taken for {added} games")
 
 
+def in_current_orientation(g, line, then_home, then_away):
+    """Lines are the HOME team's spread. Neutral-site games (conference championships,
+    say) can swap home and away in the feed between Tuesday and now, which flips the
+    sign of the same number: Indiana at UCLA +14 on Tuesday is UCLA at Indiana -14 later.
+    Re-express a saved line from the home team it was saved under to today's."""
+    if line is not None and then_home and then_away and then_home != g["home"] and then_away == g["home"]:
+        return -line
+    return line
+
+
 def tuesday_line(g, store, snapshots):
-    """The stored Tuesday line, else this week's Tuesday snapshot."""
+    """The stored Tuesday line, else this week's Tuesday snapshot - always as the
+    current home team's spread."""
     if key_of(g) in store:
-        return store[key_of(g)]["line"]
+        e = store[key_of(g)]
+        return in_current_orientation(g, e["line"], e.get("home"), e.get("away"))
     snap = snapshots.setdefault(g["week_id"], load_json(DATA / "weeks" / g["week_id"] / f"{tuesday_of(g['week_id'])}.json", {}))
-    return next((x.get("line") for x in snap.get("games", []) if key_of(x) == key_of(g)), None)
+    x = next((x for x in snap.get("games", []) if key_of(x) == key_of(g)), None)
+    return in_current_orientation(g, x.get("line"), x.get("home"), x.get("away")) if x else None
 
 
 # --- One week at a time ----------------------------------------------------------

@@ -672,7 +672,8 @@
           if (!c) return "";
           const rec = ([w, l, pu]) => `${w}-${l}${pu ? `-${pu}` : ""} (${w + l ? Math.round((100 * w) / (w + l)) : 0}%)`;
           return `${c.sideKind} · ${c.parts.join(" · ") || "All trap games"} (${c.n} games)\n` +
-            `Straight: ${rec(c.straight)}\n` + SPLIT_TEASES.map((t, k) => `Tease +${t}: ${rec(c.tease[k])}`).join("\n");
+            `Straight: ${rec(c.straight)}\n` + SPLIT_TEASES.map((t, k) => `Tease +${t}: ${rec(c.tease[k])}`).join("\n") +
+            `\n(${c.league === "NFL" ? "NFL" : "College"} trap games only)`;
         };
         const lineStar = trapStarFor(r, "Line side", lineSide), moneyStar = trapStarFor(r, "Money side", t.side);
         if (lineStar || moneyStar) starred++;
@@ -804,6 +805,7 @@
           const key = [league, c.sideKind, ...["Home", "Away"].map((x) => c.parts.includes(x) ? x : ""),
             ...["Favorite", "Underdog"].map((x) => c.parts.includes(x) ? x : ""),
             c.parts.find((x) => x.startsWith("Line ")) || ""].join("|");
+          c.league = league;
           trapStarCells.set(key, c);
         }
       }

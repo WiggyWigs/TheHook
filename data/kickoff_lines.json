@@ -8279,6 +8279,18 @@
     "home": "Tampa Bay Buccaneers",
     "start_time": "2026-12-01T01:15:00.000Z"
   },
+  "NFL:291008": {
+    "line": 1.5,
+    "home_bets": 40,
+    "home_money": 37,
+    "away_bets": 60,
+    "away_money": 63,
+    "frozen_at": "2026-12-03T19:29:26+00:00",
+    "frozen_for": "kickoff",
+    "away": "Kansas City Chiefs",
+    "home": "Los Angeles Rams",
+    "start_time": "2026-12-04T01:15:00.000Z"
+  },
   "NFL:291123": {
     "line": 3.5,
     "home_bets": 33,

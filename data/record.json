@@ -14607,6 +14607,28 @@
     "away_score": 38,
     "final": true
   },
+  "NFL:291008": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 13,
+    "week_id": "2026-12-07",
+    "start_time": "2026-12-04T01:15:00.000Z",
+    "home": "Los Angeles Rams",
+    "away": "Kansas City Chiefs",
+    "home_abbr": "LA",
+    "away_abbr": "KC",
+    "tue_line": 2.5,
+    "line": 1.5,
+    "home_bets": 40,
+    "home_money": 37,
+    "away_bets": 60,
+    "away_money": 63,
+    "frozen_at": "2026-12-03T19:29:26+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
+  },
   "NFL:291123": {
     "league": "NFL",
     "season": 2026,

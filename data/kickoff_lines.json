@@ -6743,6 +6743,18 @@
     "home": "Boise State Broncos",
     "start_time": "2026-12-05T01:00:00.000Z"
   },
+  "NCAAF:309833": {
+    "line": -3,
+    "home_bets": 58,
+    "home_money": 40,
+    "away_bets": 42,
+    "away_money": 60,
+    "frozen_at": "2026-12-05T16:15:01+00:00",
+    "frozen_for": "kickoff",
+    "away": "Wake Forest Demon Deacons",
+    "home": "Miami (FL) Hurricanes",
+    "start_time": "2026-12-05T17:00:00.000Z"
+  },
   "NCAAF:309973": {
     "line": -1.5,
     "home_bets": 66,
@@ -6754,6 +6766,30 @@
     "away": "Texas Tech Red Raiders",
     "home": "Utah Utes",
     "start_time": "2026-12-05T01:00:00.000Z"
+  },
+  "NCAAF:309978": {
+    "line": 7.5,
+    "home_bets": 61,
+    "home_money": 70,
+    "away_bets": 39,
+    "away_money": 30,
+    "frozen_at": "2026-12-05T16:15:01+00:00",
+    "frozen_for": "kickoff",
+    "away": "Toledo Rockets",
+    "home": "Buffalo Bulls",
+    "start_time": "2026-12-05T17:00:00.000Z"
+  },
+  "NCAAF:309985": {
+    "line": -8.5,
+    "home_bets": 53,
+    "home_money": 63,
+    "away_bets": 47,
+    "away_money": 37,
+    "frozen_at": "2026-12-05T16:15:01+00:00",
+    "frozen_for": "kickoff",
+    "away": "Texas Longhorns",
+    "home": "Georgia Bulldogs",
+    "start_time": "2026-12-05T21:00:00.000Z"
   },
   "NCAAF:310022": {
     "line": -3.5,

@@ -11787,9 +11787,9 @@
     "away_money": 29,
     "frozen_at": "2026-12-04T22:22:31+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 28,
+    "away_score": 17,
+    "final": true
   },
   "NCAAF:309973": {
     "league": "NCAAF",
@@ -11809,9 +11809,9 @@
     "away_money": 50,
     "frozen_at": "2026-12-04T22:22:31+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 34,
+    "away_score": 33,
+    "final": true
   },
   "NCAAF:310022": {
     "league": "NCAAF",
@@ -11853,9 +11853,9 @@
     "away_money": 40,
     "frozen_at": "2026-12-05T01:55:50+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 30,
+    "away_score": 27,
+    "final": true
   },
   "NFL:290805": {
     "league": "NFL",

@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-05T21:17:57+00:00",
+  "pulled_at": "2026-12-05T22:11:31+00:00",
   "games": [
     {
       "id": 291008,
@@ -55,9 +55,9 @@
       "away_abbr": "WAS",
       "line": 3.5,
       "home_bets": 21,
-      "home_money": 31,
+      "home_money": 32,
       "away_bets": 79,
-      "away_money": 69,
+      "away_money": 68,
       "home_score": null,
       "away_score": null
     },
@@ -235,9 +235,9 @@
       "away_abbr": "CAR",
       "line": -7,
       "home_bets": 59,
-      "home_money": 56,
+      "home_money": 55,
       "away_bets": 41,
-      "away_money": 44,
+      "away_money": 45,
       "home_score": null,
       "away_score": null
     },
@@ -255,9 +255,9 @@
       "away_abbr": "HOU",
       "line": 1.5,
       "home_bets": 42,
-      "home_money": 40,
+      "home_money": 57,
       "away_bets": 58,
-      "away_money": 60,
+      "away_money": 43,
       "home_score": null,
       "away_score": null
     },
@@ -433,13 +433,13 @@
       "away": "Texas Longhorns",
       "home_abbr": "UGA",
       "away_abbr": "TEX",
-      "line": -7.5,
+      "line": -18.5,
       "home_bets": 52,
       "home_money": 55,
       "away_bets": 48,
       "away_money": 45,
-      "home_score": 0,
-      "away_score": 0
+      "home_score": 17,
+      "away_score": 3
     },
     {
       "id": 310024,
@@ -455,9 +455,9 @@
       "away_abbr": "UNT",
       "line": -4.5,
       "home_bets": 56,
-      "home_money": 52,
+      "home_money": 49,
       "away_bets": 44,
-      "away_money": 48,
+      "away_money": 51,
       "home_score": null,
       "away_score": null
     },
@@ -474,9 +474,9 @@
       "home_abbr": "IU",
       "away_abbr": "UCLA",
       "line": -14,
-      "home_bets": 42,
+      "home_bets": 41,
       "home_money": 52,
-      "away_bets": 58,
+      "away_bets": 59,
       "away_money": 48,
       "home_score": null,
       "away_score": null

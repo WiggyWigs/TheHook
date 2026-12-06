@@ -1,0 +1,25 @@
+{
+  "pulled_at": "2026-12-06T17:42:34+00:00",
+  "games": [
+    {
+      "id": 310196,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 15,
+      "week_id": "2026-12-28",
+      "start_time": "2026-12-22T18:30:00.000Z",
+      "status": "scheduled",
+      "home": "Miami (OH) RedHawks",
+      "away": "Delaware Fightin Blue Hens",
+      "home_abbr": "M-OH",
+      "away_abbr": "DEL",
+      "line": -2.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null
+    }
+  ]
+}

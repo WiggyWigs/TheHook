@@ -6803,6 +6803,30 @@
     "home": "Georgia Southern Eagles",
     "start_time": "2026-12-05T00:00:00.000Z"
   },
+  "NCAAF:310024": {
+    "line": -4.5,
+    "home_bets": 56,
+    "home_money": 49,
+    "away_bets": 44,
+    "away_money": 51,
+    "frozen_at": "2026-12-05T22:11:31+00:00",
+    "frozen_for": "kickoff",
+    "away": "North Texas Mean Green",
+    "home": "UTSA Roadrunners",
+    "start_time": "2026-12-06T01:00:00.000Z"
+  },
+  "NCAAF:310055": {
+    "line": -14,
+    "home_bets": 41,
+    "home_money": 52,
+    "away_bets": 59,
+    "away_money": 48,
+    "frozen_at": "2026-12-05T22:11:31+00:00",
+    "frozen_for": "kickoff",
+    "away": "UCLA Bruins",
+    "home": "Indiana Hoosiers",
+    "start_time": "2026-12-06T01:00:00.000Z"
+  },
   "NCAAF:310091": {
     "line": -9.5,
     "home_bets": 39,

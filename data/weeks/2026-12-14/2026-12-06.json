@@ -1,0 +1,25 @@
+{
+  "pulled_at": "2026-12-07T01:02:00+00:00",
+  "games": [
+    {
+      "id": 290431,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 15,
+      "week_id": "2026-12-14",
+      "start_time": "2026-12-12T20:00:00.000Z",
+      "status": "scheduled",
+      "home": "Army Black Knights",
+      "away": "Navy Midshipmen",
+      "home_abbr": "ARMY",
+      "away_abbr": "NAVY",
+      "line": -1.5,
+      "home_bets": 77,
+      "home_money": 86,
+      "away_bets": 23,
+      "away_money": 14,
+      "home_score": null,
+      "away_score": null
+    }
+  ]
+}

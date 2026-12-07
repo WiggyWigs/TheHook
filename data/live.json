@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-07T01:02:00+00:00",
+  "pulled_at": "2026-12-07T09:41:23+00:00",
   "edge_threshold": 15,
   "games": [
     {
@@ -515,7 +515,7 @@
       "an_week": 13,
       "week_id": "2026-12-07",
       "start_time": "2026-12-07T01:20:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Pittsburgh Steelers",
       "away": "Houston Texans",
       "home_abbr": "PIT",
@@ -525,8 +525,10 @@
       "home_money": 47,
       "away_bets": 55,
       "away_money": 53,
-      "home_score": null,
-      "away_score": null,
+      "home_score": 13,
+      "away_score": 10,
+      "frozen_at": "2026-12-07T01:02:00+00:00",
+      "frozen_for": "kickoff",
       "tue_line": 2.5
     },
     {
@@ -541,11 +543,11 @@
       "away": "Dallas Cowboys",
       "home_abbr": "SEA",
       "away_abbr": "DAL",
-      "line": -7,
-      "home_bets": 35,
-      "home_money": 35,
-      "away_bets": 65,
-      "away_money": 65,
+      "line": -6.5,
+      "home_bets": 36,
+      "home_money": 48,
+      "away_bets": 64,
+      "away_money": 52,
       "home_score": null,
       "away_score": null,
       "tue_line": -6.5

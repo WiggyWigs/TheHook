@@ -15091,6 +15091,28 @@
     "away_score": 17,
     "final": true
   },
+  "NFL:291020": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 13,
+    "week_id": "2026-12-07",
+    "start_time": "2026-12-07T01:20:00.000Z",
+    "home": "Pittsburgh Steelers",
+    "away": "Houston Texans",
+    "home_abbr": "PIT",
+    "away_abbr": "HOU",
+    "tue_line": 2.5,
+    "line": 2.5,
+    "home_bets": 45,
+    "home_money": 47,
+    "away_bets": 55,
+    "away_money": 53,
+    "frozen_at": "2026-12-07T01:02:00+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 13,
+    "away_score": 10,
+    "final": true
+  },
   "NFL:291123": {
     "league": "NFL",
     "season": 2026,

@@ -8543,6 +8543,18 @@
     "home": "Minnesota Vikings",
     "start_time": "2026-12-06T21:25:00.000Z"
   },
+  "NFL:291020": {
+    "line": 2.5,
+    "home_bets": 45,
+    "home_money": 47,
+    "away_bets": 55,
+    "away_money": 53,
+    "frozen_at": "2026-12-07T01:02:00+00:00",
+    "frozen_for": "kickoff",
+    "away": "Houston Texans",
+    "home": "Pittsburgh Steelers",
+    "start_time": "2026-12-07T01:20:00.000Z"
+  },
   "NFL:291123": {
     "line": 3.5,
     "home_bets": 33,

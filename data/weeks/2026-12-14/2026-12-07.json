@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-07T09:41:23+00:00",
+  "pulled_at": "2026-12-08T00:22:29+00:00",
   "games": [
     {
       "id": 290431,
@@ -13,11 +13,11 @@
       "away": "Navy Midshipmen",
       "home_abbr": "ARMY",
       "away_abbr": "NAVY",
-      "line": -1.5,
-      "home_bets": 77,
-      "home_money": 85,
-      "away_bets": 23,
-      "away_money": 15,
+      "line": 1.5,
+      "home_bets": 76,
+      "home_money": 84,
+      "away_bets": 24,
+      "away_money": 16,
       "home_score": null,
       "away_score": null
     }

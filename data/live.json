@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-07T09:41:23+00:00",
+  "pulled_at": "2026-12-08T00:22:29+00:00",
   "edge_threshold": 15,
   "games": [
     {
@@ -543,11 +543,11 @@
       "away": "Dallas Cowboys",
       "home_abbr": "SEA",
       "away_abbr": "DAL",
-      "line": -6.5,
+      "line": -6,
       "home_bets": 36,
-      "home_money": 48,
+      "home_money": 40,
       "away_bets": 64,
-      "away_money": 52,
+      "away_money": 60,
       "home_score": null,
       "away_score": null,
       "tue_line": -6.5

@@ -8555,6 +8555,18 @@
     "home": "Pittsburgh Steelers",
     "start_time": "2026-12-07T01:20:00.000Z"
   },
+  "NFL:291021": {
+    "line": -6,
+    "home_bets": 36,
+    "home_money": 40,
+    "away_bets": 64,
+    "away_money": 60,
+    "frozen_at": "2026-12-08T00:22:29+00:00",
+    "frozen_for": "kickoff",
+    "away": "Dallas Cowboys",
+    "home": "Seattle Seahawks",
+    "start_time": "2026-12-08T01:15:00.000Z"
+  },
   "NFL:291123": {
     "line": 3.5,
     "home_bets": 33,

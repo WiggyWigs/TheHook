@@ -15113,6 +15113,28 @@
     "away_score": 10,
     "final": true
   },
+  "NFL:291021": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 13,
+    "week_id": "2026-12-07",
+    "start_time": "2026-12-08T01:15:00.000Z",
+    "home": "Seattle Seahawks",
+    "away": "Dallas Cowboys",
+    "home_abbr": "SEA",
+    "away_abbr": "DAL",
+    "tue_line": -6.5,
+    "line": -6,
+    "home_bets": 36,
+    "home_money": 40,
+    "away_bets": 64,
+    "away_money": 60,
+    "frozen_at": "2026-12-08T00:22:29+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 36,
+    "away_score": 10,
+    "final": true
+  },
   "NFL:291123": {
     "league": "NFL",
     "season": 2026,

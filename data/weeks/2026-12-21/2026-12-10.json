@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-10T17:04:25+00:00",
+  "pulled_at": "2026-12-10T18:51:19+00:00",
   "games": [
     {
       "id": 310341,
@@ -94,9 +94,9 @@
       "home_abbr": "BAMA",
       "away_abbr": "CIN",
       "line": -13.5,
-      "home_bets": 85,
+      "home_bets": 84,
       "home_money": 96,
-      "away_bets": 15,
+      "away_bets": 16,
       "away_money": 4,
       "home_score": null,
       "away_score": null
@@ -134,10 +134,10 @@
       "home_abbr": "TENN",
       "away_abbr": "IOWA",
       "line": -4,
-      "home_bets": 55,
-      "home_money": 78,
-      "away_bets": 45,
-      "away_money": 22,
+      "home_bets": 56,
+      "home_money": 79,
+      "away_bets": 44,
+      "away_money": 21,
       "home_score": null,
       "away_score": null
     },

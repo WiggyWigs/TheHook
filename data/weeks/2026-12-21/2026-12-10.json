@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-10T15:06:48+00:00",
+  "pulled_at": "2026-12-10T17:04:25+00:00",
   "games": [
     {
       "id": 310341,
@@ -174,9 +174,9 @@
       "home_abbr": "MIA",
       "away_abbr": "TTU",
       "line": -7,
-      "home_bets": 35,
+      "home_bets": 36,
       "home_money": 34,
-      "away_bets": 65,
+      "away_bets": 64,
       "away_money": 66,
       "home_score": null,
       "away_score": null

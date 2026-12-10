@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-10T15:06:48+00:00",
+  "pulled_at": "2026-12-10T17:04:25+00:00",
   "games": [
     {
       "id": 310355,
@@ -213,7 +213,7 @@
       "away": "Memphis Tigers",
       "home_abbr": "LT",
       "away_abbr": "MEM",
-      "line": -2.5,
+      "line": -1.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

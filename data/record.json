@@ -15135,6 +15135,28 @@
     "away_score": 10,
     "final": true
   },
+  "NFL:291022": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 14,
+    "week_id": "2026-12-14",
+    "start_time": "2026-12-11T01:15:00.000Z",
+    "home": "New England Patriots",
+    "away": "Minnesota Vikings",
+    "home_abbr": "NE",
+    "away_abbr": "MIN",
+    "tue_line": 4.5,
+    "line": 4.5,
+    "home_bets": 39,
+    "home_money": 37,
+    "away_bets": 61,
+    "away_money": 63,
+    "frozen_at": "2026-12-10T18:51:19+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 9,
+    "away_score": 10,
+    "final": true
+  },
   "NFL:291123": {
     "league": "NFL",
     "season": 2026,

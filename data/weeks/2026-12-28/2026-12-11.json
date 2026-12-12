@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-11T08:21:57+00:00",
+  "pulled_at": "2026-12-12T02:14:13+00:00",
   "games": [
     {
       "id": 310196,
@@ -173,7 +173,7 @@
       "away": "San Diego State Aztecs",
       "home_abbr": "UNLV",
       "away_abbr": "SDSU",
-      "line": -1.5,
+      "line": -2.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,
@@ -213,7 +213,7 @@
       "away": "James Madison Dukes",
       "home_abbr": "PITT",
       "away_abbr": "JMU",
-      "line": 3,
+      "line": 3.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,
@@ -233,7 +233,7 @@
       "away": "Illinois Fighting Illini",
       "home_abbr": "UNC",
       "away_abbr": "ILL",
-      "line": -6,
+      "line": -6.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-12T13:29:04+00:00",
+  "pulled_at": "2026-12-12T17:49:44+00:00",
   "games": [
     {
       "id": 310355,
@@ -33,7 +33,7 @@
       "away": "Oklahoma State Cowboys",
       "home_abbr": "CLEM",
       "away_abbr": "OKST",
-      "line": -1.5,
+      "line": -2.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

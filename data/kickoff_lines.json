@@ -6671,6 +6671,18 @@
     "home": "Western Kentucky Hilltoppers",
     "start_time": "2026-11-28T18:00:00.000Z"
   },
+  "NCAAF:290431": {
+    "line": 3,
+    "home_bets": 60,
+    "home_money": 55,
+    "away_bets": 40,
+    "away_money": 45,
+    "frozen_at": "2026-12-12T17:49:44+00:00",
+    "frozen_for": "kickoff",
+    "away": "Navy Midshipmen",
+    "home": "Army Black Knights",
+    "start_time": "2026-12-12T20:00:00.000Z"
+  },
   "NCAAF:309827": {
     "line": 21.5,
     "home_bets": 28,

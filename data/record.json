@@ -11659,6 +11659,28 @@
     "away_score": 35,
     "final": true
   },
+  "NCAAF:290431": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 15,
+    "week_id": "2026-12-14",
+    "start_time": "2026-12-12T20:00:00.000Z",
+    "home": "Army Black Knights",
+    "away": "Navy Midshipmen",
+    "home_abbr": "ARMY",
+    "away_abbr": "NAVY",
+    "tue_line": 2.5,
+    "line": 3,
+    "home_bets": 60,
+    "home_money": 55,
+    "away_bets": 40,
+    "away_money": 45,
+    "frozen_at": "2026-12-12T17:49:44+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
+  },
   "NCAAF:309827": {
     "league": "NCAAF",
     "season": 2026,

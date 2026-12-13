@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-13T05:11:32+00:00",
+  "pulled_at": "2026-12-13T07:53:25+00:00",
   "games": [
     {
       "id": 310355,
@@ -34,10 +34,10 @@
       "home_abbr": "CLEM",
       "away_abbr": "OKST",
       "line": -2.5,
-      "home_bets": null,
-      "home_money": null,
-      "away_bets": null,
-      "away_money": null,
+      "home_bets": 18,
+      "home_money": 32,
+      "away_bets": 82,
+      "away_money": 68,
       "home_score": null,
       "away_score": null
     },

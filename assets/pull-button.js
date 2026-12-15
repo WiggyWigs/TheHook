@@ -105,20 +105,31 @@
     const say = (t) => { msg.textContent = t; };
     const showForget = () => { forget.hidden = !getKey(); };
 
+    let busy = false; // a tap is being handled
     async function refreshLock() {
       const reason = await LOCKS[lock]();
-      btn.disabled = !!reason;
+      btn.disabled = busy || !!reason;
       if (reason) say(reason);
       else if (msg.dataset.state !== "sent") say("");
       return reason;
     }
 
     btn.addEventListener("click", async () => {
+      // Block repeat taps right away: the lock check below waits on the
+      // network, and every tap that gets through starts another run.
+      if (busy) return;
+      busy = true;
+      btn.disabled = true;
+      try { await send(); } finally { busy = false; }
+    });
+
+    async function send() {
       if (await refreshLock()) return;
+      btn.disabled = true;
       let key = getKey();
       if (!key) {
         key = (window.prompt("Paste your GitHub key (starts with github_pat_). It's saved in this browser only.") || "").trim();
-        if (!key) return;
+        if (!key) { btn.disabled = false; return; }
       }
       btn.disabled = true;
       say("Starting…");
@@ -145,7 +156,7 @@
       }
       btn.disabled = false;
       showForget();
-    });
+    }
 
     forget.addEventListener("click", (e) => {
       e.preventDefault();

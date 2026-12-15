@@ -3555,6 +3555,83 @@
     "away": "North Dakota State Bison",
     "home": "New Mexico Lobos"
   },
+  "NCAAF:310322": {
+    "week_id": "2026-12-21",
+    "line": -1.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Indiana Hoosiers",
+    "home": "BYU Cougars"
+  },
+  "NCAAF:310323": {
+    "week_id": "2026-12-21",
+    "line": -7,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Texas Tech Red Raiders",
+    "home": "Miami (FL) Hurricanes"
+  },
+  "NCAAF:310324": {
+    "week_id": "2026-12-21",
+    "line": -4.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Iowa Hawkeyes",
+    "home": "Tennessee Volunteers"
+  },
+  "NCAAF:310325": {
+    "week_id": "2026-12-21",
+    "line": -18.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Boise State Broncos",
+    "home": "Texas Longhorns"
+  },
+  "NCAAF:310330": {
+    "week_id": "2026-12-21",
+    "line": -14,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Cincinnati Bearcats",
+    "home": "Alabama Crimson Tide"
+  },
+  "NCAAF:310331": {
+    "week_id": "2026-12-21",
+    "line": -13.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Western Michigan Broncos",
+    "home": "Texas State Bobcats"
+  },
+  "NCAAF:310341": {
+    "week_id": "2026-12-21",
+    "line": -4,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Kennesaw State Owls",
+    "home": "Tulsa Golden Hurricane"
+  },
+  "NCAAF:310342": {
+    "week_id": "2026-12-21",
+    "line": 12.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "North Texas Mean Green",
+    "home": "Buffalo Bulls"
+  },
+  "NCAAF:310343": {
+    "week_id": "2026-12-21",
+    "line": 4,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Fresno State Bulldogs",
+    "home": "South Alabama Jaguars"
+  },
+  "NCAAF:310344": {
+    "week_id": "2026-12-21",
+    "line": 2.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "UConn Huskies",
+    "home": "Florida Atlantic Owls"
+  },
+  "NCAAF:310345": {
+    "week_id": "2026-12-21",
+    "line": 6,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Appalachian State Mountaineers",
+    "home": "Middle Tennessee Blue Raiders"
+  },
   "NFL:290805": {
     "week_id": "2026-11-30",
     "line": -8.5,
@@ -4555,6 +4632,118 @@
     "taken_at": "2026-12-09T00:20:36+00:00",
     "away": "Pittsburgh Steelers",
     "home": "Jacksonville Jaguars"
+  },
+  "NFL:291037": {
+    "week_id": "2026-12-21",
+    "line": 10.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "San Francisco 49ers",
+    "home": "Los Angeles Chargers"
+  },
+  "NFL:291038": {
+    "week_id": "2026-12-21",
+    "line": 11.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Seattle Seahawks",
+    "home": "Philadelphia Eagles"
+  },
+  "NFL:291039": {
+    "week_id": "2026-12-21",
+    "line": -2.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Chicago Bears",
+    "home": "Buffalo Bills"
+  },
+  "NFL:291040": {
+    "week_id": "2026-12-21",
+    "line": -2.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Baltimore Ravens",
+    "home": "Pittsburgh Steelers"
+  },
+  "NFL:291041": {
+    "week_id": "2026-12-21",
+    "line": -3,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Cleveland Browns",
+    "home": "New York Giants"
+  },
+  "NFL:291042": {
+    "week_id": "2026-12-21",
+    "line": 3.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Cincinnati Bengals",
+    "home": "Carolina Panthers"
+  },
+  "NFL:291043": {
+    "week_id": "2026-12-21",
+    "line": -5.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Atlanta Falcons",
+    "home": "Washington Commanders"
+  },
+  "NFL:291044": {
+    "week_id": "2026-12-21",
+    "line": -6.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "New Orleans Saints",
+    "home": "Tampa Bay Buccaneers"
+  },
+  "NFL:291045": {
+    "week_id": "2026-12-21",
+    "line": -13.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Miami Dolphins",
+    "home": "Green Bay Packers"
+  },
+  "NFL:291046": {
+    "week_id": "2026-12-21",
+    "line": -3.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Jacksonville Jaguars",
+    "home": "Houston Texans"
+  },
+  "NFL:291047": {
+    "week_id": "2026-12-21",
+    "line": -1.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Indianapolis Colts",
+    "home": "Tennessee Titans"
+  },
+  "NFL:291048": {
+    "week_id": "2026-12-21",
+    "line": 3.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "New York Jets",
+    "home": "Arizona Cardinals"
+  },
+  "NFL:291049": {
+    "week_id": "2026-12-21",
+    "line": -3.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Dallas Cowboys",
+    "home": "Los Angeles Rams"
+  },
+  "NFL:291050": {
+    "week_id": "2026-12-21",
+    "line": 6.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Denver Broncos",
+    "home": "Las Vegas Raiders"
+  },
+  "NFL:291051": {
+    "week_id": "2026-12-21",
+    "line": -3.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "Detroit Lions",
+    "home": "Minnesota Vikings"
+  },
+  "NFL:291052": {
+    "week_id": "2026-12-21",
+    "line": -10.5,
+    "taken_at": "2026-12-15T19:16:39+00:00",
+    "away": "New England Patriots",
+    "home": "Kansas City Chiefs"
   },
   "NFL:291123": {
     "week_id": "2026-11-09",

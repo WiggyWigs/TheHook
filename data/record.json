@@ -15465,6 +15465,28 @@
     "away_score": 40,
     "final": true
   },
+  "NFL:291036": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 14,
+    "week_id": "2026-12-14",
+    "start_time": "2026-12-15T01:15:00.000Z",
+    "home": "Jacksonville Jaguars",
+    "away": "Pittsburgh Steelers",
+    "home_abbr": "JAC",
+    "away_abbr": "PIT",
+    "tue_line": -6.5,
+    "line": -6,
+    "home_bets": 56,
+    "home_money": 63,
+    "away_bets": 44,
+    "away_money": 37,
+    "frozen_at": "2026-12-14T05:28:45+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
+  },
   "NFL:291123": {
     "league": "NFL",
     "season": 2026,

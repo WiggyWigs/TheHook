@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-14T05:28:45+00:00",
+  "pulled_at": "2026-12-15T03:18:36+00:00",
   "games": [
     {
       "id": 291022,
@@ -288,18 +288,18 @@
       "an_week": 14,
       "week_id": "2026-12-14",
       "start_time": "2026-12-15T01:15:00.000Z",
-      "status": "scheduled",
+      "status": "inprogress",
       "home": "Jacksonville Jaguars",
       "away": "Pittsburgh Steelers",
       "home_abbr": "JAC",
       "away_abbr": "PIT",
-      "line": -6,
-      "home_bets": 56,
-      "home_money": 63,
-      "away_bets": 44,
-      "away_money": 37,
-      "home_score": null,
-      "away_score": null
+      "line": -11.5,
+      "home_bets": 57,
+      "home_money": 59,
+      "away_bets": 43,
+      "away_money": 41,
+      "home_score": 17,
+      "away_score": 9
     }
   ]
 }

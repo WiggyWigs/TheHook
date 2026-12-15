@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-14T05:28:45+00:00",
+  "pulled_at": "2026-12-15T03:18:36+00:00",
   "games": [
     {
       "id": 310196,
@@ -14,10 +14,10 @@
       "home_abbr": "M-OH",
       "away_abbr": "DEL",
       "line": 3,
-      "home_bets": 81,
-      "home_money": 71,
-      "away_bets": 19,
-      "away_money": 29,
+      "home_bets": 82,
+      "home_money": 70,
+      "away_bets": 18,
+      "away_money": 30,
       "home_score": null,
       "away_score": null
     },
@@ -34,9 +34,9 @@
       "home_abbr": "GASO",
       "away_abbr": "TOL",
       "line": -7.5,
-      "home_bets": 28,
+      "home_bets": 26,
       "home_money": 50,
-      "away_bets": 72,
+      "away_bets": 74,
       "away_money": 50,
       "home_score": null,
       "away_score": null
@@ -94,10 +94,10 @@
       "home_abbr": "AFA",
       "away_abbr": "UTSA",
       "line": -8.5,
-      "home_bets": null,
-      "home_money": null,
-      "away_bets": null,
-      "away_money": null,
+      "home_bets": 21,
+      "home_money": 59,
+      "away_bets": 79,
+      "away_money": 41,
       "home_score": null,
       "away_score": null
     },

@@ -33,7 +33,11 @@ jobs:
   pull:
     runs-on: ubuntu-latest
     steps:
+      # ref: main, not the commit the run was started on: a run that waited
+      # in the concurrency queue must build on the pull that finished ahead of it.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -46,13 +50,29 @@ jobs:
         run: python scripts/fetch_hook.py
 
       # Rebase before pushing: the photo workflow and uploads push to the same
-      # branch, and this job only touches data/, so a rebase can't conflict.
+      # branch but never touch the pulled data. If main moved under us with
+      # another pull anyway, drop our snapshot and redo the pull on top of it
+      # instead of failing on a data-file conflict.
       - name: Commit
+        env:
+          PULL_SOURCE: ${{ inputs.source }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
           git diff --staged --quiet && exit 0
           git commit -m "Pull lines ($(date -u +%F))"
-          git pull --rebase
-          git push
+          for i in 1 2 3; do
+            if git pull --rebase; then
+              git push && exit 0
+            else
+              git rebase --abort
+              git reset --hard origin/main
+              python scripts/fetch_hook.py
+              git add data/
+              git diff --staged --quiet && exit 0
+              git commit -m "Pull lines ($(date -u +%F))"
+            fi
+            sleep 5
+          done
+          exit 1

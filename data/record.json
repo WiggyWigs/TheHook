@@ -12033,6 +12033,28 @@
     "away_score": 35,
     "final": true
   },
+  "NCAAF:310343": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 16,
+    "week_id": "2026-12-21",
+    "start_time": "2026-12-17T00:30:00.000Z",
+    "home": "Fresno State Bulldogs",
+    "away": "South Alabama Jaguars",
+    "home_abbr": "FRES",
+    "away_abbr": "USA",
+    "tue_line": -4,
+    "line": 3.5,
+    "home_bets": 56,
+    "home_money": 75,
+    "away_bets": 44,
+    "away_money": 25,
+    "frozen_at": "2026-12-16T19:23:44+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
+  },
   "NFL:290805": {
     "league": "NFL",
     "season": 2026,

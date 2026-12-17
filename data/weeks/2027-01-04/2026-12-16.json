@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-16T19:23:44+00:00",
+  "pulled_at": "2026-12-17T01:45:00+00:00",
   "games": [
     {
       "id": 310355,
@@ -34,10 +34,10 @@
       "home_abbr": "CLEM",
       "away_abbr": "OKST",
       "line": -2.5,
-      "home_bets": 22,
-      "home_money": 40,
-      "away_bets": 78,
-      "away_money": 60,
+      "home_bets": 23,
+      "home_money": 43,
+      "away_bets": 77,
+      "away_money": 57,
       "home_score": null,
       "away_score": null
     },
@@ -93,7 +93,7 @@
       "away": "Penn State Nittany Lions",
       "home_abbr": "UK",
       "away_abbr": "PSU",
-      "line": -3,
+      "line": -2.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,
@@ -193,7 +193,7 @@
       "away": "Oklahoma Sooners",
       "home_abbr": "WIS",
       "away_abbr": "OU",
-      "line": 4,
+      "line": 3.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,
@@ -213,7 +213,7 @@
       "away": "Memphis Tigers",
       "home_abbr": "LT",
       "away_abbr": "MEM",
-      "line": 7,
+      "line": 7.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

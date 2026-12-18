@@ -8795,6 +8795,18 @@
     "home": "Jacksonville Jaguars",
     "start_time": "2026-12-15T01:15:00.000Z"
   },
+  "NFL:291037": {
+    "line": 9.5,
+    "home_bets": 22,
+    "home_money": 32,
+    "away_bets": 78,
+    "away_money": 68,
+    "frozen_at": "2026-12-18T00:15:42+00:00",
+    "frozen_for": "kickoff",
+    "away": "San Francisco 49ers",
+    "home": "Los Angeles Chargers",
+    "start_time": "2026-12-18T01:15:00.000Z"
+  },
   "NFL:291123": {
     "line": 3.5,
     "home_bets": 33,

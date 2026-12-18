@@ -15553,6 +15553,28 @@
     "away_score": 9,
     "final": true
   },
+  "NFL:291037": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 15,
+    "week_id": "2026-12-21",
+    "start_time": "2026-12-18T01:15:00.000Z",
+    "home": "Los Angeles Chargers",
+    "away": "San Francisco 49ers",
+    "home_abbr": "LAC",
+    "away_abbr": "SF",
+    "tue_line": 10.5,
+    "line": 9.5,
+    "home_bets": 22,
+    "home_money": 32,
+    "away_bets": 78,
+    "away_money": 68,
+    "frozen_at": "2026-12-18T00:15:42+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 21,
+    "away_score": 31,
+    "final": true
+  },
   "NFL:291123": {
     "league": "NFL",
     "season": 2026,

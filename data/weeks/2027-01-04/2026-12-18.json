@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-18T06:18:36+00:00",
+  "pulled_at": "2026-12-18T13:41:13+00:00",
   "games": [
     {
       "id": 310355,
@@ -14,10 +14,10 @@
       "home_abbr": "SC",
       "away_abbr": "ECU",
       "line": -14.5,
-      "home_bets": 74,
-      "home_money": 93,
-      "away_bets": 26,
-      "away_money": 7,
+      "home_bets": 75,
+      "home_money": 94,
+      "away_bets": 25,
+      "away_money": 6,
       "home_score": null,
       "away_score": null
     },
@@ -34,9 +34,9 @@
       "home_abbr": "CLEM",
       "away_abbr": "OKST",
       "line": -2.5,
-      "home_bets": 24,
+      "home_bets": 25,
       "home_money": 44,
-      "away_bets": 76,
+      "away_bets": 75,
       "away_money": 56,
       "home_score": null,
       "away_score": null
@@ -94,9 +94,9 @@
       "home_abbr": "UK",
       "away_abbr": "PSU",
       "line": -2.5,
-      "home_bets": 69,
+      "home_bets": 70,
       "home_money": 74,
-      "away_bets": 31,
+      "away_bets": 30,
       "away_money": 26,
       "home_score": null,
       "away_score": null

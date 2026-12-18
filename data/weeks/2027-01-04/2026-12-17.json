@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-17T19:33:04+00:00",
+  "pulled_at": "2026-12-18T00:15:42+00:00",
   "games": [
     {
       "id": 310355,
@@ -14,10 +14,10 @@
       "home_abbr": "SC",
       "away_abbr": "ECU",
       "line": -14.5,
-      "home_bets": 73,
-      "home_money": 94,
-      "away_bets": 27,
-      "away_money": 6,
+      "home_bets": 74,
+      "home_money": 93,
+      "away_bets": 26,
+      "away_money": 7,
       "home_score": null,
       "away_score": null
     },
@@ -193,7 +193,7 @@
       "away": "Oklahoma Sooners",
       "home_abbr": "WIS",
       "away_abbr": "OU",
-      "line": 3.5,
+      "line": 3,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,
@@ -253,7 +253,7 @@
       "away": "Iowa State Cyclones",
       "home_abbr": "LSU",
       "away_abbr": "ISU",
-      "line": -6.5,
+      "line": -7,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

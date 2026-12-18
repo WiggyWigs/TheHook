@@ -11989,6 +11989,28 @@
     "away_score": 27,
     "final": true
   },
+  "NCAAF:310330": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 16,
+    "week_id": "2026-12-21",
+    "start_time": "2026-12-18T19:30:00.000Z",
+    "home": "Alabama Crimson Tide",
+    "away": "Cincinnati Bearcats",
+    "home_abbr": "BAMA",
+    "away_abbr": "CIN",
+    "tue_line": -14,
+    "line": -14,
+    "home_bets": 77,
+    "home_money": 86,
+    "away_bets": 23,
+    "away_money": 14,
+    "frozen_at": "2026-12-18T18:45:59+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
+  },
   "NCAAF:310341": {
     "league": "NCAAF",
     "season": 2026,

@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-18T18:45:59+00:00",
+  "pulled_at": "2026-12-18T19:33:08+00:00",
   "games": [
     {
       "id": 310355,
@@ -14,9 +14,9 @@
       "home_abbr": "SC",
       "away_abbr": "ECU",
       "line": -14.5,
-      "home_bets": 74,
+      "home_bets": 75,
       "home_money": 93,
-      "away_bets": 26,
+      "away_bets": 25,
       "away_money": 7,
       "home_score": null,
       "away_score": null

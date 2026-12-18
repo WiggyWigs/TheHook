@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-18T18:45:59+00:00",
+  "pulled_at": "2026-12-18T19:33:08+00:00",
   "games": [
     {
       "id": 310346,
@@ -14,10 +14,10 @@
       "home_abbr": "GASO",
       "away_abbr": "TOL",
       "line": -10.5,
-      "home_bets": 25,
-      "home_money": 43,
-      "away_bets": 75,
-      "away_money": 57,
+      "home_bets": 24,
+      "home_money": 42,
+      "away_bets": 76,
+      "away_money": 58,
       "home_score": null,
       "away_score": null
     },

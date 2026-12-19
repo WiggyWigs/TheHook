@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-19T05:56:53+00:00",
+  "pulled_at": "2026-12-19T12:58:35+00:00",
   "games": [
     {
       "id": 310355,
@@ -35,9 +35,9 @@
       "away_abbr": "OKST",
       "line": -2.5,
       "home_bets": 26,
-      "home_money": 44,
+      "home_money": 45,
       "away_bets": 74,
-      "away_money": 56,
+      "away_money": 55,
       "home_score": null,
       "away_score": null
     },
@@ -54,9 +54,9 @@
       "home_abbr": "ORE",
       "away_abbr": "HOU",
       "line": -3.5,
-      "home_bets": 61,
+      "home_bets": 60,
       "home_money": 26,
-      "away_bets": 39,
+      "away_bets": 40,
       "away_money": 74,
       "home_score": null,
       "away_score": null
@@ -94,9 +94,9 @@
       "home_abbr": "UK",
       "away_abbr": "PSU",
       "line": -2.5,
-      "home_bets": 70,
+      "home_bets": 69,
       "home_money": 73,
-      "away_bets": 30,
+      "away_bets": 31,
       "away_money": 27,
       "home_score": null,
       "away_score": null
@@ -114,10 +114,10 @@
       "home_abbr": "NEB",
       "away_abbr": "FLA",
       "line": 2.5,
-      "home_bets": 37,
-      "home_money": 17,
-      "away_bets": 63,
-      "away_money": 83,
+      "home_bets": 38,
+      "home_money": 18,
+      "away_bets": 62,
+      "away_money": 82,
       "home_score": null,
       "away_score": null
     },
@@ -175,9 +175,9 @@
       "away_abbr": "BAY",
       "line": -3,
       "home_bets": 71,
-      "home_money": 79,
+      "home_money": 80,
       "away_bets": 29,
-      "away_money": 21,
+      "away_money": 20,
       "home_score": null,
       "away_score": null
     },
@@ -193,7 +193,7 @@
       "away": "BYU Cougars",
       "home_abbr": "UGA",
       "away_abbr": "BYU",
-      "line": -16.5,
+      "line": -17.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

@@ -6863,6 +6863,18 @@
     "home": "BYU Cougars",
     "start_time": "2026-12-19T01:00:00.000Z"
   },
+  "NCAAF:310324": {
+    "line": -3.5,
+    "home_bets": 58,
+    "home_money": 57,
+    "away_bets": 42,
+    "away_money": 43,
+    "frozen_at": "2026-12-19T14:39:24+00:00",
+    "frozen_for": "kickoff",
+    "away": "Iowa Hawkeyes",
+    "home": "Tennessee Volunteers",
+    "start_time": "2026-12-19T17:00:00.000Z"
+  },
   "NCAAF:310330": {
     "line": -14,
     "home_bets": 77,

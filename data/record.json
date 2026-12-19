@@ -12011,6 +12011,28 @@
     "away_score": 21,
     "final": true
   },
+  "NCAAF:310324": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 16,
+    "week_id": "2026-12-21",
+    "start_time": "2026-12-19T17:00:00.000Z",
+    "home": "Tennessee Volunteers",
+    "away": "Iowa Hawkeyes",
+    "home_abbr": "TENN",
+    "away_abbr": "IOWA",
+    "tue_line": -4.5,
+    "line": -3.5,
+    "home_bets": 58,
+    "home_money": 57,
+    "away_bets": 42,
+    "away_money": 43,
+    "frozen_at": "2026-12-19T14:39:24+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
+  },
   "NCAAF:310330": {
     "league": "NCAAF",
     "season": 2026,

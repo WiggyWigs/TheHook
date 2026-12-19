@@ -11989,6 +11989,28 @@
     "away_score": 27,
     "final": true
   },
+  "NCAAF:310322": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 16,
+    "week_id": "2026-12-21",
+    "start_time": "2026-12-19T01:00:00.000Z",
+    "home": "BYU Cougars",
+    "away": "Indiana Hoosiers",
+    "home_abbr": "BYU",
+    "away_abbr": "IU",
+    "tue_line": -1.5,
+    "line": -1.5,
+    "home_bets": 42,
+    "home_money": 53,
+    "away_bets": 58,
+    "away_money": 47,
+    "frozen_at": "2026-12-19T00:08:30+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 31,
+    "away_score": 21,
+    "final": true
+  },
   "NCAAF:310330": {
     "league": "NCAAF",
     "season": 2026,

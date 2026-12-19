@@ -6875,6 +6875,18 @@
     "home": "Tennessee Volunteers",
     "start_time": "2026-12-19T17:00:00.000Z"
   },
+  "NCAAF:310325": {
+    "line": -17.5,
+    "home_bets": 42,
+    "home_money": 32,
+    "away_bets": 58,
+    "away_money": 68,
+    "frozen_at": "2026-12-19T17:28:28+00:00",
+    "frozen_for": "kickoff",
+    "away": "Boise State Broncos",
+    "home": "Texas Longhorns",
+    "start_time": "2026-12-19T20:30:00.000Z"
+  },
   "NCAAF:310330": {
     "line": -14,
     "home_bets": 77,

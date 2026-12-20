@@ -6863,6 +6863,18 @@
     "home": "BYU Cougars",
     "start_time": "2026-12-19T01:00:00.000Z"
   },
+  "NCAAF:310323": {
+    "line": -7.5,
+    "home_bets": 40,
+    "home_money": 39,
+    "away_bets": 60,
+    "away_money": 61,
+    "frozen_at": "2026-12-19T21:55:16+00:00",
+    "frozen_for": "kickoff",
+    "away": "Texas Tech Red Raiders",
+    "home": "Miami (FL) Hurricanes",
+    "start_time": "2026-12-20T00:30:00.000Z"
+  },
   "NCAAF:310324": {
     "line": -3.5,
     "home_bets": 58,
@@ -8866,6 +8878,30 @@
     "away": "San Francisco 49ers",
     "home": "Los Angeles Chargers",
     "start_time": "2026-12-18T01:15:00.000Z"
+  },
+  "NFL:291038": {
+    "line": 11.5,
+    "home_bets": 13,
+    "home_money": 15,
+    "away_bets": 87,
+    "away_money": 85,
+    "frozen_at": "2026-12-19T21:55:16+00:00",
+    "frozen_for": "kickoff",
+    "away": "Seattle Seahawks",
+    "home": "Philadelphia Eagles",
+    "start_time": "2026-12-19T22:00:00.000Z"
+  },
+  "NFL:291039": {
+    "line": -3,
+    "home_bets": 32,
+    "home_money": 35,
+    "away_bets": 68,
+    "away_money": 65,
+    "frozen_at": "2026-12-19T21:55:16+00:00",
+    "frozen_for": "kickoff",
+    "away": "Chicago Bears",
+    "home": "Buffalo Bills",
+    "start_time": "2026-12-20T01:20:00.000Z"
   },
   "NFL:291123": {
     "line": 3.5,

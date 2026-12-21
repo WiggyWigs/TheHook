@@ -6959,6 +6959,18 @@
     "home": "Florida Atlantic Owls",
     "start_time": "2026-12-18T16:00:00.000Z"
   },
+  "NCAAF:310345": {
+    "line": 7,
+    "home_bets": 43,
+    "home_money": 20,
+    "away_bets": 57,
+    "away_money": 80,
+    "frozen_at": "2026-12-21T06:58:53+00:00",
+    "frozen_for": "kickoff",
+    "away": "Appalachian State Mountaineers",
+    "home": "Middle Tennessee Blue Raiders",
+    "start_time": "2026-12-21T16:00:00.000Z"
+  },
   "NFL:290805": {
     "line": -8.5,
     "home_bets": 59,

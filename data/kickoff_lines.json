@@ -9035,6 +9035,18 @@
     "home": "Las Vegas Raiders",
     "start_time": "2026-12-20T21:25:00.000Z"
   },
+  "NFL:291051": {
+    "line": -3.5,
+    "home_bets": 23,
+    "home_money": 21,
+    "away_bets": 77,
+    "away_money": 79,
+    "frozen_at": "2026-12-21T00:16:11+00:00",
+    "frozen_for": "kickoff",
+    "away": "Detroit Lions",
+    "home": "Minnesota Vikings",
+    "start_time": "2026-12-21T01:20:00.000Z"
+  },
   "NFL:291123": {
     "line": 3.5,
     "home_bets": 33,

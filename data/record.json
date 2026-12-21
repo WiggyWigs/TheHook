@@ -15967,9 +15967,9 @@
     "away_money": 53,
     "frozen_at": "2026-12-20T19:07:37+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 30,
+    "away_score": 23,
+    "final": true
   },
   "NFL:291050": {
     "league": "NFL",
@@ -15989,9 +15989,31 @@
     "away_money": 74,
     "frozen_at": "2026-12-20T19:07:37+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 30,
+    "away_score": 31,
+    "final": true
+  },
+  "NFL:291051": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 15,
+    "week_id": "2026-12-21",
+    "start_time": "2026-12-21T01:20:00.000Z",
+    "home": "Minnesota Vikings",
+    "away": "Detroit Lions",
+    "home_abbr": "MIN",
+    "away_abbr": "DET",
+    "tue_line": -3.5,
+    "line": -3.5,
+    "home_bets": 23,
+    "home_money": 21,
+    "away_bets": 77,
+    "away_money": 79,
+    "frozen_at": "2026-12-21T00:16:11+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 24,
+    "away_score": 27,
+    "final": true
   },
   "NFL:291123": {
     "league": "NFL",

@@ -12099,6 +12099,28 @@
     "away_score": 27,
     "final": true
   },
+  "NCAAF:310331": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 16,
+    "week_id": "2026-12-21",
+    "start_time": "2026-12-21T19:30:00.000Z",
+    "home": "Texas State Bobcats",
+    "away": "Western Michigan Broncos",
+    "home_abbr": "TXST",
+    "away_abbr": "WMU",
+    "tue_line": -13.5,
+    "line": -13.5,
+    "home_bets": 63,
+    "home_money": 83,
+    "away_bets": 37,
+    "away_money": 17,
+    "frozen_at": "2026-12-21T16:42:18+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 65,
+    "away_score": 17,
+    "final": true
+  },
   "NCAAF:310341": {
     "league": "NCAAF",
     "season": 2026,
@@ -12205,9 +12227,9 @@
     "away_money": 80,
     "frozen_at": "2026-12-21T06:58:53+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 10,
+    "away_score": 45,
+    "final": true
   },
   "NFL:290805": {
     "league": "NFL",

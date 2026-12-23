@@ -11677,9 +11677,9 @@
     "away_money": 45,
     "frozen_at": "2026-12-12T17:49:44+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 27,
+    "away_score": 24,
+    "final": true
   },
   "NCAAF:309827": {
     "league": "NCAAF",
@@ -12142,6 +12142,28 @@
     "home_score": 65,
     "away_score": 17,
     "final": true
+  },
+  "NCAAF:310332": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 17,
+    "week_id": "2026-12-28",
+    "start_time": "2026-12-23T19:00:00.000Z",
+    "home": "Jacksonville State Gamecocks",
+    "away": "Louisiana Ragin' Cajuns",
+    "home_abbr": "JVST",
+    "away_abbr": "UL",
+    "tue_line": null,
+    "line": 4,
+    "home_bets": 48,
+    "home_money": 31,
+    "away_bets": 52,
+    "away_money": 69,
+    "frozen_at": "2026-12-23T16:28:01+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
   },
   "NCAAF:310341": {
     "league": "NCAAF",

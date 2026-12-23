@@ -6935,6 +6935,18 @@
     "home": "Texas State Bobcats",
     "start_time": "2026-12-21T19:30:00.000Z"
   },
+  "NCAAF:310332": {
+    "line": 4,
+    "home_bets": 48,
+    "home_money": 31,
+    "away_bets": 52,
+    "away_money": 69,
+    "frozen_at": "2026-12-23T16:28:01+00:00",
+    "frozen_for": "kickoff",
+    "away": "Louisiana Ragin' Cajuns",
+    "home": "Jacksonville State Gamecocks",
+    "start_time": "2026-12-23T19:00:00.000Z"
+  },
   "NCAAF:310341": {
     "line": -4,
     "home_bets": 43,

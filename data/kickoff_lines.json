@@ -7067,6 +7067,18 @@
     "home": "New Mexico Lobos",
     "start_time": "2026-12-24T02:00:00.000Z"
   },
+  "NCAAF:310350": {
+    "line": 1.5,
+    "home_bets": 51,
+    "home_money": 61,
+    "away_bets": 49,
+    "away_money": 39,
+    "frozen_at": "2026-12-24T16:11:35+00:00",
+    "frozen_for": "kickoff",
+    "away": "Wyoming Cowboys",
+    "home": "Tulane Green Wave",
+    "start_time": "2026-12-24T19:30:00.000Z"
+  },
   "NFL:290805": {
     "line": -8.5,
     "home_bets": 59,

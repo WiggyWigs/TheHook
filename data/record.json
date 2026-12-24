@@ -12385,6 +12385,28 @@
     "away_score": 20,
     "final": true
   },
+  "NCAAF:310350": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 17,
+    "week_id": "2026-12-28",
+    "start_time": "2026-12-24T19:30:00.000Z",
+    "home": "Tulane Green Wave",
+    "away": "Wyoming Cowboys",
+    "home_abbr": "TULN",
+    "away_abbr": "WYO",
+    "tue_line": null,
+    "line": 1.5,
+    "home_bets": 51,
+    "home_money": 61,
+    "away_bets": 49,
+    "away_money": 39,
+    "frozen_at": "2026-12-24T16:11:35+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
+  },
   "NFL:290805": {
     "league": "NFL",
     "season": 2026,

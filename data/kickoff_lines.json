@@ -6947,6 +6947,18 @@
     "home": "Jacksonville State Gamecocks",
     "start_time": "2026-12-23T19:00:00.000Z"
   },
+  "NCAAF:310333": {
+    "line": -9.5,
+    "home_bets": 38,
+    "home_money": 35,
+    "away_bets": 62,
+    "away_money": 65,
+    "frozen_at": "2026-12-23T21:52:48+00:00",
+    "frozen_for": "kickoff",
+    "away": "UTSA Roadrunners",
+    "home": "Air Force Falcons",
+    "start_time": "2026-12-23T22:30:00.000Z"
+  },
   "NCAAF:310341": {
     "line": -4,
     "home_bets": 43,
@@ -7030,6 +7042,30 @@
     "away": "Arizona State Sun Devils",
     "home": "Washington Huskies",
     "start_time": "2026-12-23T01:30:00.000Z"
+  },
+  "NCAAF:310348": {
+    "line": -1.5,
+    "home_bets": 58,
+    "home_money": 58,
+    "away_bets": 42,
+    "away_money": 42,
+    "frozen_at": "2026-12-23T21:52:48+00:00",
+    "frozen_for": "kickoff",
+    "away": "Stanford Cardinal",
+    "home": "Oregon State Beavers",
+    "start_time": "2026-12-24T00:30:00.000Z"
+  },
+  "NCAAF:310349": {
+    "line": 3,
+    "home_bets": 59,
+    "home_money": 58,
+    "away_bets": 41,
+    "away_money": 42,
+    "frozen_at": "2026-12-23T21:52:48+00:00",
+    "frozen_for": "kickoff",
+    "away": "Liberty Flames",
+    "home": "New Mexico Lobos",
+    "start_time": "2026-12-24T02:00:00.000Z"
   },
   "NFL:290805": {
     "line": -8.5,

@@ -12187,6 +12187,28 @@
     "away_score": 7,
     "final": true
   },
+  "NCAAF:310334": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 17,
+    "week_id": "2026-12-28",
+    "start_time": "2026-12-25T00:00:00.000Z",
+    "home": "UNLV Rebels",
+    "away": "San Diego State Aztecs",
+    "home_abbr": "UNLV",
+    "away_abbr": "SDSU",
+    "tue_line": null,
+    "line": -6.5,
+    "home_bets": 71,
+    "home_money": 84,
+    "away_bets": 29,
+    "away_money": 16,
+    "frozen_at": "2026-12-24T21:51:33+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
+  },
   "NCAAF:310341": {
     "league": "NCAAF",
     "season": 2026,
@@ -12403,9 +12425,9 @@
     "away_money": 39,
     "frozen_at": "2026-12-24T16:11:35+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 26,
+    "away_score": 34,
+    "final": true
   },
   "NFL:290805": {
     "league": "NFL",
@@ -16256,6 +16278,28 @@
     "home_score": 20,
     "away_score": 23,
     "final": true
+  },
+  "NFL:291053": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 16,
+    "week_id": "2026-12-28",
+    "start_time": "2026-12-25T01:15:00.000Z",
+    "home": "Philadelphia Eagles",
+    "away": "Houston Texans",
+    "home_abbr": "PHI",
+    "away_abbr": "HOU",
+    "tue_line": null,
+    "line": 6.5,
+    "home_bets": 37,
+    "home_money": 34,
+    "away_bets": 63,
+    "away_money": 66,
+    "frozen_at": "2026-12-24T21:51:33+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
   },
   "NFL:291123": {
     "league": "NFL",

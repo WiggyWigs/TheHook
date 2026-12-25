@@ -9203,6 +9203,30 @@
     "home": "Philadelphia Eagles",
     "start_time": "2026-12-25T01:15:00.000Z"
   },
+  "NFL:291054": {
+    "line": -3.5,
+    "home_bets": 59,
+    "home_money": 40,
+    "away_bets": 41,
+    "away_money": 60,
+    "frozen_at": "2026-12-25T17:30:13+00:00",
+    "frozen_for": "kickoff",
+    "away": "Green Bay Packers",
+    "home": "Chicago Bears",
+    "start_time": "2026-12-25T18:00:00.000Z"
+  },
+  "NFL:291055": {
+    "line": 3,
+    "home_bets": 47,
+    "home_money": 56,
+    "away_bets": 53,
+    "away_money": 44,
+    "frozen_at": "2026-12-25T17:30:13+00:00",
+    "frozen_for": "kickoff",
+    "away": "Buffalo Bills",
+    "home": "Denver Broncos",
+    "start_time": "2026-12-25T21:30:00.000Z"
+  },
   "NFL:291123": {
     "line": 3.5,
     "home_bets": 33,

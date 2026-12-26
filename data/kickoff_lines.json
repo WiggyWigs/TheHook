@@ -6971,6 +6971,18 @@
     "home": "UNLV Rebels",
     "start_time": "2026-12-25T00:00:00.000Z"
   },
+  "NCAAF:310335": {
+    "line": -3,
+    "home_bets": 57,
+    "home_money": 54,
+    "away_bets": 43,
+    "away_money": 46,
+    "frozen_at": "2026-12-26T13:59:13+00:00",
+    "frozen_for": "kickoff",
+    "away": "Virginia Cavaliers",
+    "home": "Northwestern Wildcats",
+    "start_time": "2026-12-26T17:00:00.000Z"
+  },
   "NCAAF:310341": {
     "line": -4,
     "home_bets": 43,
@@ -7090,6 +7102,18 @@
     "away": "Wyoming Cowboys",
     "home": "Tulane Green Wave",
     "start_time": "2026-12-24T19:30:00.000Z"
+  },
+  "NCAAF:310351": {
+    "line": 7,
+    "home_bets": 49,
+    "home_money": 26,
+    "away_bets": 51,
+    "away_money": 74,
+    "frozen_at": "2026-12-26T13:59:13+00:00",
+    "frozen_for": "kickoff",
+    "away": "James Madison Dukes",
+    "home": "Pittsburgh Panthers",
+    "start_time": "2026-12-26T19:00:00.000Z"
   },
   "NFL:290805": {
     "line": -8.5,

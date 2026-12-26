@@ -9227,6 +9227,18 @@
     "home": "Denver Broncos",
     "start_time": "2026-12-25T21:30:00.000Z"
   },
+  "NFL:291056": {
+    "line": -3.5,
+    "home_bets": 52,
+    "home_money": 62,
+    "away_bets": 48,
+    "away_money": 38,
+    "frozen_at": "2026-12-25T23:20:23+00:00",
+    "frozen_for": "kickoff",
+    "away": "Los Angeles Rams",
+    "home": "Seattle Seahawks",
+    "start_time": "2026-12-26T01:15:00.000Z"
+  },
   "NFL:291123": {
     "line": 3.5,
     "home_bets": 33,

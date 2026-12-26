@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-26T13:02:28+00:00",
+  "pulled_at": "2026-12-26T13:59:13+00:00",
   "games": [
     {
       "id": 310355,
@@ -114,9 +114,9 @@
       "home_abbr": "UTAH",
       "away_abbr": "MIA",
       "line": 1.5,
-      "home_bets": 66,
+      "home_bets": 67,
       "home_money": 85,
-      "away_bets": 34,
+      "away_bets": 33,
       "away_money": 15,
       "home_score": null,
       "away_score": null
@@ -174,10 +174,10 @@
       "home_abbr": "MISS",
       "away_abbr": "USC",
       "line": 1.5,
-      "home_bets": 65,
-      "home_money": 59,
-      "away_bets": 35,
-      "away_money": 41,
+      "home_bets": 64,
+      "home_money": 58,
+      "away_bets": 36,
+      "away_money": 42,
       "home_score": null,
       "away_score": null
     },
@@ -195,9 +195,9 @@
       "away_abbr": "BAY",
       "line": -3,
       "home_bets": 79,
-      "home_money": 78,
+      "home_money": 77,
       "away_bets": 21,
-      "away_money": 22,
+      "away_money": 23,
       "home_score": null,
       "away_score": null
     },
@@ -275,9 +275,9 @@
       "away_abbr": "OU",
       "line": 3,
       "home_bets": 29,
-      "home_money": 55,
+      "home_money": 56,
       "away_bets": 71,
-      "away_money": 45,
+      "away_money": 44,
       "home_score": null,
       "away_score": null
     },

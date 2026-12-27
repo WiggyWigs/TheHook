@@ -9299,6 +9299,42 @@
     "home": "Seattle Seahawks",
     "start_time": "2026-12-26T01:15:00.000Z"
   },
+  "NFL:291057": {
+    "line": -2.5,
+    "home_bets": 13,
+    "home_money": 15,
+    "away_bets": 87,
+    "away_money": 85,
+    "frozen_at": "2026-12-27T14:16:39+00:00",
+    "frozen_for": "kickoff",
+    "away": "New England Patriots",
+    "home": "New York Jets",
+    "start_time": "2026-12-27T18:00:00.000Z"
+  },
+  "NFL:291058": {
+    "line": -3,
+    "home_bets": 17,
+    "home_money": 20,
+    "away_bets": 83,
+    "away_money": 80,
+    "frozen_at": "2026-12-27T14:16:39+00:00",
+    "frozen_for": "kickoff",
+    "away": "Cleveland Browns",
+    "home": "Baltimore Ravens",
+    "start_time": "2026-12-27T18:00:00.000Z"
+  },
+  "NFL:291059": {
+    "line": 4.5,
+    "home_bets": 43,
+    "home_money": 43,
+    "away_bets": 57,
+    "away_money": 57,
+    "frozen_at": "2026-12-27T14:16:39+00:00",
+    "frozen_for": "kickoff",
+    "away": "Los Angeles Chargers",
+    "home": "Miami Dolphins",
+    "start_time": "2026-12-27T18:00:00.000Z"
+  },
   "NFL:291060": {
     "line": 9.5,
     "home_bets": 18,
@@ -9322,6 +9358,42 @@
     "away": "Washington Commanders",
     "home": "Minnesota Vikings",
     "start_time": "2026-12-27T01:00:00.000Z"
+  },
+  "NFL:291062": {
+    "line": -7,
+    "home_bets": 61,
+    "home_money": 61,
+    "away_bets": 39,
+    "away_money": 39,
+    "frozen_at": "2026-12-27T14:16:39+00:00",
+    "frozen_for": "kickoff",
+    "away": "Arizona Cardinals",
+    "home": "New Orleans Saints",
+    "start_time": "2026-12-27T18:00:00.000Z"
+  },
+  "NFL:291063": {
+    "line": 3.5,
+    "home_bets": 46,
+    "home_money": 36,
+    "away_bets": 54,
+    "away_money": 64,
+    "frozen_at": "2026-12-27T14:16:39+00:00",
+    "frozen_for": "kickoff",
+    "away": "Tampa Bay Buccaneers",
+    "home": "Atlanta Falcons",
+    "start_time": "2026-12-27T18:00:00.000Z"
+  },
+  "NFL:291064": {
+    "line": 3,
+    "home_bets": 37,
+    "home_money": 38,
+    "away_bets": 63,
+    "away_money": 62,
+    "frozen_at": "2026-12-27T14:16:39+00:00",
+    "frozen_for": "kickoff",
+    "away": "Carolina Panthers",
+    "home": "Pittsburgh Steelers",
+    "start_time": "2026-12-27T18:00:00.000Z"
   },
   "NFL:291123": {
     "line": 3.5,

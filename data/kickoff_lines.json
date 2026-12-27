@@ -7139,6 +7139,18 @@
     "home": "Central Michigan Chippewas",
     "start_time": "2026-12-26T22:30:00.000Z"
   },
+  "NCAAF:310353": {
+    "line": -3.5,
+    "home_bets": 52,
+    "home_money": 44,
+    "away_bets": 48,
+    "away_money": 56,
+    "frozen_at": "2026-12-27T00:24:23+00:00",
+    "frozen_for": "kickoff",
+    "away": "Minnesota Golden Gophers",
+    "home": "UCF Knights",
+    "start_time": "2026-12-27T00:30:00.000Z"
+  },
   "NFL:290805": {
     "line": -8.5,
     "home_bets": 59,
@@ -9298,6 +9310,18 @@
     "away": "Cincinnati Bengals",
     "home": "Indianapolis Colts",
     "start_time": "2026-12-26T21:30:00.000Z"
+  },
+  "NFL:291061": {
+    "line": -7,
+    "home_bets": 66,
+    "home_money": 59,
+    "away_bets": 34,
+    "away_money": 41,
+    "frozen_at": "2026-12-27T00:24:23+00:00",
+    "frozen_for": "kickoff",
+    "away": "Washington Commanders",
+    "home": "Minnesota Vikings",
+    "start_time": "2026-12-27T01:00:00.000Z"
   },
   "NFL:291123": {
     "line": 3.5,

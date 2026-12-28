@@ -6911,6 +6911,18 @@
     "home": "Texas Longhorns",
     "start_time": "2026-12-19T20:30:00.000Z"
   },
+  "NCAAF:310326": {
+    "line": 3.5,
+    "home_bets": 47,
+    "home_money": 24,
+    "away_bets": 53,
+    "away_money": 76,
+    "frozen_at": "2026-12-28T07:50:59+00:00",
+    "frozen_for": "kickoff",
+    "away": "Army Black Knights",
+    "home": "Virginia Tech Hokies",
+    "start_time": "2026-12-28T19:00:00.000Z"
+  },
   "NCAAF:310330": {
     "line": -14,
     "home_bets": 77,

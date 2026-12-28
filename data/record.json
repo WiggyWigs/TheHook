@@ -12099,6 +12099,28 @@
     "away_score": 18,
     "final": true
   },
+  "NCAAF:310326": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 17,
+    "week_id": "2026-12-28",
+    "start_time": "2026-12-28T19:00:00.000Z",
+    "home": "Virginia Tech Hokies",
+    "away": "Army Black Knights",
+    "home_abbr": "VT",
+    "away_abbr": "ARMY",
+    "tue_line": null,
+    "line": 3.5,
+    "home_bets": 47,
+    "home_money": 24,
+    "away_bets": 53,
+    "away_money": 76,
+    "frozen_at": "2026-12-28T07:50:59+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
+  },
   "NCAAF:310330": {
     "league": "NCAAF",
     "season": 2026,

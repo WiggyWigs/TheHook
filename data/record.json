@@ -16697,6 +16697,28 @@
     "away_score": 9,
     "final": true
   },
+  "NFL:291067": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 16,
+    "week_id": "2026-12-28",
+    "start_time": "2026-12-28T01:20:00.000Z",
+    "home": "Dallas Cowboys",
+    "away": "Jacksonville Jaguars",
+    "home_abbr": "DAL",
+    "away_abbr": "JAC",
+    "tue_line": null,
+    "line": 3,
+    "home_bets": 40,
+    "home_money": 46,
+    "away_bets": 60,
+    "away_money": 54,
+    "frozen_at": "2026-12-28T00:43:44+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 24,
+    "away_score": 30,
+    "final": true
+  },
   "NFL:291123": {
     "league": "NFL",
     "season": 2026,

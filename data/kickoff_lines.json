@@ -9395,6 +9395,30 @@
     "home": "Pittsburgh Steelers",
     "start_time": "2026-12-27T18:00:00.000Z"
   },
+  "NFL:291065": {
+    "line": -3,
+    "home_bets": 51,
+    "home_money": 50,
+    "away_bets": 49,
+    "away_money": 50,
+    "frozen_at": "2026-12-27T19:28:19+00:00",
+    "frozen_for": "kickoff",
+    "away": "Tennessee Titans",
+    "home": "Las Vegas Raiders",
+    "start_time": "2026-12-27T21:05:00.000Z"
+  },
+  "NFL:291066": {
+    "line": 2.5,
+    "home_bets": 48,
+    "home_money": 54,
+    "away_bets": 52,
+    "away_money": 46,
+    "frozen_at": "2026-12-27T19:28:19+00:00",
+    "frozen_for": "kickoff",
+    "away": "San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "start_time": "2026-12-27T21:25:00.000Z"
+  },
   "NFL:291123": {
     "line": 3.5,
     "home_bets": 33,

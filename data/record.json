@@ -16495,9 +16495,9 @@
     "away_money": 85,
     "frozen_at": "2026-12-27T14:16:39+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 34,
+    "away_score": 0,
+    "final": true
   },
   "NFL:291058": {
     "league": "NFL",
@@ -16517,9 +16517,9 @@
     "away_money": 80,
     "frozen_at": "2026-12-27T14:16:39+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 23,
+    "away_score": 20,
+    "final": true
   },
   "NFL:291059": {
     "league": "NFL",
@@ -16539,9 +16539,9 @@
     "away_money": 57,
     "frozen_at": "2026-12-27T14:16:39+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 20,
+    "away_score": 22,
+    "final": true
   },
   "NFL:291060": {
     "league": "NFL",
@@ -16605,9 +16605,9 @@
     "away_money": 39,
     "frozen_at": "2026-12-27T14:16:39+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 41,
+    "away_score": 16,
+    "final": true
   },
   "NFL:291063": {
     "league": "NFL",
@@ -16627,9 +16627,9 @@
     "away_money": 64,
     "frozen_at": "2026-12-27T14:16:39+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 9,
+    "away_score": 26,
+    "final": true
   },
   "NFL:291064": {
     "league": "NFL",
@@ -16649,9 +16649,53 @@
     "away_money": 62,
     "frozen_at": "2026-12-27T14:16:39+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 6,
+    "away_score": 16,
+    "final": true
+  },
+  "NFL:291065": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 16,
+    "week_id": "2026-12-28",
+    "start_time": "2026-12-27T21:05:00.000Z",
+    "home": "Las Vegas Raiders",
+    "away": "Tennessee Titans",
+    "home_abbr": "LV",
+    "away_abbr": "TEN",
+    "tue_line": null,
+    "line": -3,
+    "home_bets": 51,
+    "home_money": 50,
+    "away_bets": 49,
+    "away_money": 50,
+    "frozen_at": "2026-12-27T19:28:19+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 16,
+    "away_score": 10,
+    "final": true
+  },
+  "NFL:291066": {
+    "league": "NFL",
+    "season": 2026,
+    "an_week": 16,
+    "week_id": "2026-12-28",
+    "start_time": "2026-12-27T21:25:00.000Z",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "home_abbr": "KC",
+    "away_abbr": "SF",
+    "tue_line": null,
+    "line": 2.5,
+    "home_bets": 48,
+    "home_money": 54,
+    "away_bets": 52,
+    "away_money": 46,
+    "frozen_at": "2026-12-27T19:28:19+00:00",
+    "frozen_for": "kickoff",
+    "home_score": 20,
+    "away_score": 9,
+    "final": true
   },
   "NFL:291123": {
     "league": "NFL",

@@ -7163,6 +7163,18 @@
     "home": "UCF Knights",
     "start_time": "2026-12-27T00:30:00.000Z"
   },
+  "NCAAF:310354": {
+    "line": -12.5,
+    "home_bets": 70,
+    "home_money": 90,
+    "away_bets": 30,
+    "away_money": 10,
+    "frozen_at": "2026-12-28T19:51:52+00:00",
+    "frozen_for": "kickoff",
+    "away": "Duke Blue Devils",
+    "home": "Arizona Wildcats",
+    "start_time": "2026-12-28T22:00:00.000Z"
+  },
   "NFL:290805": {
     "line": -8.5,
     "home_bets": 59,
@@ -9442,6 +9454,18 @@
     "away": "Jacksonville Jaguars",
     "home": "Dallas Cowboys",
     "start_time": "2026-12-28T01:20:00.000Z"
+  },
+  "NFL:291068": {
+    "line": -7,
+    "home_bets": 68,
+    "home_money": 69,
+    "away_bets": 32,
+    "away_money": 31,
+    "frozen_at": "2026-12-28T19:51:52+00:00",
+    "frozen_for": "kickoff",
+    "away": "New York Giants",
+    "home": "Detroit Lions",
+    "start_time": "2026-12-29T01:15:00.000Z"
   },
   "NFL:291123": {
     "line": 3.5,

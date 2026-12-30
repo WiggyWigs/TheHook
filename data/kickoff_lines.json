@@ -7043,6 +7043,18 @@
     "home": "Auburn Tigers",
     "start_time": "2026-12-30T16:30:00.000Z"
   },
+  "NCAAF:310338": {
+    "line": -1.5,
+    "home_bets": 61,
+    "home_money": 52,
+    "away_bets": 39,
+    "away_money": 48,
+    "frozen_at": "2026-12-30T16:55:46+00:00",
+    "frozen_for": "kickoff",
+    "away": "Penn State Nittany Lions",
+    "home": "Kentucky Wildcats",
+    "start_time": "2026-12-30T20:00:00.000Z"
+  },
   "NCAAF:310341": {
     "line": -4,
     "home_bets": 43,

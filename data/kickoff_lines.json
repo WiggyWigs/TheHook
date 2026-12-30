@@ -6923,6 +6923,30 @@
     "home": "Virginia Tech Hokies",
     "start_time": "2026-12-28T19:00:00.000Z"
   },
+  "NCAAF:310327": {
+    "line": -3,
+    "home_bets": 40,
+    "home_money": 65,
+    "away_bets": 60,
+    "away_money": 35,
+    "frozen_at": "2026-12-29T03:30:25+00:00",
+    "frozen_for": "kickoff",
+    "away": "Oklahoma State Cowboys",
+    "home": "Clemson Tigers",
+    "start_time": "2026-12-29T22:30:00.000Z"
+  },
+  "NCAAF:310328": {
+    "line": -3.5,
+    "home_bets": 57,
+    "home_money": 60,
+    "away_bets": 43,
+    "away_money": 40,
+    "frozen_at": "2026-12-29T03:30:25+00:00",
+    "frozen_for": "kickoff",
+    "away": "Houston Cougars",
+    "home": "Oregon Ducks",
+    "start_time": "2026-12-30T02:00:00.000Z"
+  },
   "NCAAF:310330": {
     "line": -14,
     "home_bets": 77,
@@ -7006,6 +7030,18 @@
     "away": "Illinois Fighting Illini",
     "home": "North Carolina Tar Heels",
     "start_time": "2026-12-26T20:30:00.000Z"
+  },
+  "NCAAF:310337": {
+    "line": -11.5,
+    "home_bets": 61,
+    "home_money": 93,
+    "away_bets": 39,
+    "away_money": 7,
+    "frozen_at": "2026-12-29T03:30:25+00:00",
+    "frozen_for": "kickoff",
+    "away": "Louisville Cardinals",
+    "home": "Auburn Tigers",
+    "start_time": "2026-12-30T16:30:00.000Z"
   },
   "NCAAF:310341": {
     "line": -4,
@@ -7174,6 +7210,18 @@
     "away": "Duke Blue Devils",
     "home": "Arizona Wildcats",
     "start_time": "2026-12-28T22:00:00.000Z"
+  },
+  "NCAAF:310355": {
+    "line": -14,
+    "home_bets": 65,
+    "home_money": 74,
+    "away_bets": 35,
+    "away_money": 26,
+    "frozen_at": "2026-12-29T03:30:25+00:00",
+    "frozen_for": "kickoff",
+    "away": "East Carolina Pirates",
+    "home": "South Carolina Gamecocks",
+    "start_time": "2026-12-29T19:00:00.000Z"
   },
   "NFL:290805": {
     "line": -8.5,

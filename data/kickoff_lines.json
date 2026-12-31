@@ -7235,6 +7235,18 @@
     "home": "South Carolina Gamecocks",
     "start_time": "2026-12-29T19:00:00.000Z"
   },
+  "NCAAF:310686": {
+    "line": -1.5,
+    "home_bets": 49,
+    "home_money": 46,
+    "away_bets": 51,
+    "away_money": 54,
+    "frozen_at": "2026-12-30T22:43:57+00:00",
+    "frozen_for": "kickoff",
+    "away": "Miami (FL) Hurricanes",
+    "home": "Utah Utes",
+    "start_time": "2026-12-31T00:30:00.000Z"
+  },
   "NFL:290805": {
     "line": -8.5,
     "home_bets": 59,

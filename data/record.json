@@ -12359,9 +12359,9 @@
     "away_money": 48,
     "frozen_at": "2026-12-30T16:55:46+00:00",
     "frozen_for": "kickoff",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 20,
+    "away_score": 27,
+    "final": true
   },
   "NCAAF:310341": {
     "league": "NCAAF",
@@ -12692,6 +12692,28 @@
     "home_score": 35,
     "away_score": 27,
     "final": true
+  },
+  "NCAAF:310686": {
+    "league": "NCAAF",
+    "season": 2026,
+    "an_week": 18,
+    "week_id": "2027-01-04",
+    "start_time": "2026-12-31T00:30:00.000Z",
+    "home": "Utah Utes",
+    "away": "Miami (FL) Hurricanes",
+    "home_abbr": "UTAH",
+    "away_abbr": "MIA",
+    "tue_line": null,
+    "line": -1.5,
+    "home_bets": 49,
+    "home_money": 46,
+    "away_bets": 51,
+    "away_money": 54,
+    "frozen_at": "2026-12-30T22:43:57+00:00",
+    "frozen_for": "kickoff",
+    "home_score": null,
+    "away_score": null,
+    "final": false
   },
   "NFL:290805": {
     "league": "NFL",

@@ -7055,6 +7055,18 @@
     "home": "Kentucky Wildcats",
     "start_time": "2026-12-30T20:00:00.000Z"
   },
+  "NCAAF:310339": {
+    "line": 1.5,
+    "home_bets": 39,
+    "home_money": 63,
+    "away_bets": 61,
+    "away_money": 37,
+    "frozen_at": "2026-12-31T16:59:58+00:00",
+    "frozen_for": "kickoff",
+    "away": "Florida Gators",
+    "home": "Nebraska Cornhuskers",
+    "start_time": "2026-12-31T17:00:00.000Z"
+  },
   "NCAAF:310341": {
     "line": -4,
     "home_bets": 43,
@@ -7234,6 +7246,30 @@
     "away": "East Carolina Pirates",
     "home": "South Carolina Gamecocks",
     "start_time": "2026-12-29T19:00:00.000Z"
+  },
+  "NCAAF:310356": {
+    "line": -10.5,
+    "home_bets": 60,
+    "home_money": 79,
+    "away_bets": 40,
+    "away_money": 21,
+    "frozen_at": "2026-12-31T16:59:58+00:00",
+    "frozen_for": "kickoff",
+    "away": "SMU Mustangs",
+    "home": "UCLA Bruins",
+    "start_time": "2026-12-31T19:00:00.000Z"
+  },
+  "NCAAF:310357": {
+    "line": -6.5,
+    "home_bets": 61,
+    "home_money": 85,
+    "away_bets": 39,
+    "away_money": 15,
+    "frozen_at": "2026-12-31T16:59:58+00:00",
+    "frozen_for": "kickoff",
+    "away": "USC Trojans",
+    "home": "Ole Miss Rebels",
+    "start_time": "2026-12-31T20:45:00.000Z"
   },
   "NCAAF:310686": {
     "line": -1.5,

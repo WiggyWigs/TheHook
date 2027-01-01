@@ -1,0 +1,25 @@
+{
+  "pulled_at": "2027-01-01T21:36:47+00:00",
+  "games": [
+    {
+      "id": 310817,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 20,
+      "week_id": "2027-01-18",
+      "start_time": "2027-01-16T00:30:00.000Z",
+      "status": "scheduled",
+      "home": "Utah Utes",
+      "away": "Notre Dame Fighting Irish",
+      "home_abbr": "UTAH",
+      "away_abbr": "ND",
+      "line": 6.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null
+    }
+  ]
+}

@@ -7283,6 +7283,30 @@
     "home": "Missouri Tigers",
     "start_time": "2027-01-01T00:30:00.000Z"
   },
+  "NCAAF:310619": {
+    "line": -17.5,
+    "home_bets": 47,
+    "home_money": 47,
+    "away_bets": 53,
+    "away_money": 53,
+    "frozen_at": "2027-01-01T13:26:35+00:00",
+    "frozen_for": "kickoff",
+    "away": "BYU Cougars",
+    "home": "Georgia Bulldogs",
+    "start_time": "2027-01-01T21:00:00.000Z"
+  },
+  "NCAAF:310652": {
+    "line": -10.5,
+    "home_bets": 46,
+    "home_money": 54,
+    "away_bets": 54,
+    "away_money": 46,
+    "frozen_at": "2027-01-01T13:26:35+00:00",
+    "frozen_for": "kickoff",
+    "away": "Iowa Hawkeyes",
+    "home": "Notre Dame Fighting Irish",
+    "start_time": "2027-01-01T17:00:00.000Z"
+  },
   "NCAAF:310686": {
     "line": -1.5,
     "home_bets": 49,

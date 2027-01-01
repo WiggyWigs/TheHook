@@ -7271,6 +7271,18 @@
     "home": "Ole Miss Rebels",
     "start_time": "2026-12-31T20:45:00.000Z"
   },
+  "NCAAF:310358": {
+    "line": -3.5,
+    "home_bets": 64,
+    "home_money": 72,
+    "away_bets": 36,
+    "away_money": 28,
+    "frozen_at": "2026-12-31T22:29:38+00:00",
+    "frozen_for": "kickoff",
+    "away": "Baylor Bears",
+    "home": "Missouri Tigers",
+    "start_time": "2027-01-01T00:30:00.000Z"
+  },
   "NCAAF:310686": {
     "line": -1.5,
     "home_bets": 49,
@@ -9574,6 +9586,18 @@
     "away": "New York Giants",
     "home": "Detroit Lions",
     "start_time": "2026-12-29T01:15:00.000Z"
+  },
+  "NFL:291069": {
+    "line": -10.5,
+    "home_bets": 64,
+    "home_money": 65,
+    "away_bets": 36,
+    "away_money": 35,
+    "frozen_at": "2026-12-31T22:29:38+00:00",
+    "frozen_for": "kickoff",
+    "away": "Baltimore Ravens",
+    "home": "Cincinnati Bengals",
+    "start_time": "2027-01-01T01:15:00.000Z"
   },
   "NFL:291123": {
     "line": 3.5,
